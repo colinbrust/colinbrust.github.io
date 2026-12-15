@@ -1,5 +1,5 @@
 ---
-title: "404"
+title: "Page not found"
 ---
 
-Page not found, sorry! Try the search or navigate back to the base website.
+Sorry, that page doesn't exist. Try the search above or head back to the [home page](/index.qmd).

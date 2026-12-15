@@ -1,0 +1,16 @@
+---
+# HOW TO ADD A POST
+# 1. Copy this folder to blog/posts/YYYY-MM-DD-short-slug/
+# 2. Fill in the fields below, write the post, and drop any images
+#    into the same folder (the first image becomes the listing thumbnail,
+#    or set `image:` explicitly).
+# 3. Run `quarto render` and commit the docs/ folder.
+# (Folders starting with "_" are never rendered, so this template stays hidden.)
+title: "Post title"
+description: "One-sentence summary shown on the Blog page."
+date: "2026-12-15"
+categories: [code, outdoors]
+# image: cover.jpg
+---
+
+Write your post here.

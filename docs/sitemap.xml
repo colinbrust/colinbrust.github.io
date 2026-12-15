@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://colinbrust.com/research/index.html</loc>
-    <lastmod>2024-03-10T16:55:03.227Z</lastmod>
-  </url>
-  <url>
-    <loc>https://colinbrust.com/posts/index.html</loc>
-    <lastmod>2024-03-10T16:55:03.751Z</lastmod>
-  </url>
-  <url>
-    <loc>https://colinbrust.com/projects/index.html</loc>
-    <lastmod>2024-03-10T16:55:04.782Z</lastmod>
-  </url>
-  <url>
     <loc>https://colinbrust.com/index.html</loc>
-    <lastmod>2024-03-10T16:55:05.035Z</lastmod>
+    <lastmod>2026-12-15T22:16:45.177Z</lastmod>
+  </url>
+  <url>
+    <loc>https://colinbrust.com/research/index.html</loc>
+    <lastmod>2026-12-15T22:16:58.939Z</lastmod>
   </url>
   <url>
     <loc>https://colinbrust.com/cv/index.html</loc>
-    <lastmod>2024-03-10T16:55:06.490Z</lastmod>
+    <lastmod>2026-12-15T22:17:03.978Z</lastmod>
+  </url>
+  <url>
+    <loc>https://colinbrust.com/blog/index.html</loc>
+    <lastmod>2026-12-15T22:17:00.890Z</lastmod>
+  </url>
+  <url>
+    <loc>https://colinbrust.com/van-life.html</loc>
+    <lastmod>2026-12-15T22:17:02.466Z</lastmod>
   </url>
 </urlset>

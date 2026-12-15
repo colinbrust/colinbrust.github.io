@@ -1,0 +1,6 @@
+# Options shared by every blog post
+freeze: true
+title-block-banner: false
+toc: true
+toc-location: right
+citation: false

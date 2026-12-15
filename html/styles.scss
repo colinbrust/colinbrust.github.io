@@ -1,120 +1,365 @@
 /*-- scss:defaults --*/
 
-/* From https://github.com/andrewheiss/ath-quarto/blob/main/html/ath.scss */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
 
-$white:    #ffffff !default;
-$gray-100: #f8f9fa !default;
-$gray-200: #e9ecef !default;
-$gray-300: #dee2e6 !default;
-$gray-400: #ced4da !default;
-$gray-500: #adb5bd !default;
-$gray-600: #868e96 !default;
-$gray-700: #495057 !default;
-$gray-800: #373a3c !default;
-$gray-900: #212529 !default;
-$black:    #000000 !default;
+// Palette: neutral slate with a deep teal accent
+$slate-50:  #f8fafc !default;
+$slate-100: #f1f5f9 !default;
+$slate-200: #e2e8f0 !default;
+$slate-300: #cbd5e1 !default;
+$slate-500: #64748b !default;
+$slate-600: #475569 !default;
+$slate-700: #334155 !default;
+$slate-900: #0f172a !default;
 
-$blue:    #2780e3 !default;
-$indigo:  #6610f2 !default;
-$purple:  #170C3A !default;
-$pink:    #A52C60 !default;
-$red:     #CF4446 !default;
-$orange:  #EE6A24 !default;
-$light-orange:  #FB9E07 !default;
-$yellow:  #F6D645 !default;
-$green:   #118230 !default;
-$teal:    #068194 !default;
-$cyan:    #3093CF !default;
+$accent:       #0f766e !default;
+$accent-hover: #115e59 !default;
 
-$primary:   $teal!default;
-$secondary: $gray-700 !default;
-$success:   $green !default;
-$info:      $cyan !default;
-$warning:   $orange !default;
-$danger:    $red !default;
-$light:     $gray-400 !default;
-$dark:      $black !default;
+$primary:   $accent !default;
+$secondary: $slate-600 !default;
+$body-bg:    #ffffff !default;
+$body-color: $slate-700 !default;
+$headings-color: $slate-900 !default;
+$text-muted: $slate-500 !default;
+$border-color: $slate-200 !default;
 
+// Card surfaces (overridden in dark.scss)
+$card-surface: #ffffff !default;
+$card-border:  $slate-200 !default;
+$soft-surface: $slate-50 !default;
 
+// Typography
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !default;
+$font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace !default;
+$font-size-root: 17px !default;
+$line-height-base: 1.7 !default;
+$headings-font-weight: 700 !default;
 
 // Links
-$link-color: $primary !default;
+$link-color: $accent !default;
 $link-decoration: none !default;
-$link-hover-color: $red !default;
+$link-hover-color: $accent-hover !default;
 $link-hover-decoration: underline !default;
 
+// Navbar
+$navbar-bg: rgba(255, 255, 255, 0.85) !default;
+$navbar-fg: $slate-700 !default;
+$navbar-hl: $accent !default;
+
 // Footer
-$footer-bg: $gray-900 !default;
-$footer-fg: $gray-300 !default;
+$footer-bg: $body-bg !default;
+$footer-fg: $slate-500 !default;
 
-// Inline code
-$code-bg: $gray-200 !default;
-$code-color: $gray-900 !default;
+// Code
+$code-bg: $slate-100 !default;
+$code-color: $slate-900 !default;
 
-// TOC
-$toc-color: $orange;
-$toc-font-size: 1em;
-
-// Code copy
-$btn-code-copy-color-active: $orange !default;
+$border-radius: 0.5rem !default;
+$border-radius-lg: 0.75rem !default;
+$btn-border-radius: 999px !default;
+$btn-border-radius-lg: 999px !default;
 
 
 /*-- scss:rules --*/
 
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
-.nav-footer {
-    align-items: flex-start;  // Align all flex items to the top
+h1, h2, h3, .title {
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  border-bottom: none;
+  margin-top: 2.5rem;
+}
+
+// ---- Page width -----------------------------------------------------------
+// Every page uses page-layout: full; cap it so lines stay readable on big screens.
+#quarto-content.page-layout-full,
+.page-layout-full #quarto-content {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+// ---- Navbar ---------------------------------------------------------------
+.navbar {
+  backdrop-filter: saturate(180%) blur(10px);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid $border-color;
+  box-shadow: none;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+
+  .navbar-title {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding-left: 0.85rem !important;
+    padding-right: 0.85rem !important;
+  }
+
+  .nav-link.active {
+    color: $accent !important;
+  }
+}
+
+// ---- Page title block -----------------------------------------------------
+.quarto-title-block .title,
+#title-block-header .title {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.quarto-title-block .description,
+#title-block-header .description {
+  color: $text-muted;
+  font-size: 1.15rem;
+}
+
+#title-block-header {
+  margin-bottom: 2rem;
+}
+
+// ---- Buttons --------------------------------------------------------------
+.btn {
+  font-weight: 500;
+  padding: 0.45rem 1.1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+    text-decoration: none;
+  }
+}
+
+.btn-primary:hover {
+  box-shadow: 0 6px 16px rgba($accent, 0.25);
+}
+
+// ---- Home / about page ----------------------------------------------------
+.quarto-about-trestles {
+  .about-entity {
+    .about-image {
+      border-radius: 50%;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+    }
+
+    .about-links .about-link {
+      border-radius: 999px;
+      border: 1px solid $border-color;
+      font-weight: 500;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.95rem;
+      transition: border-color 0.15s ease, color 0.15s ease;
+
+      &:hover {
+        border-color: $accent;
+        color: $accent;
+        text-decoration: none;
+      }
+    }
+  }
+
+  .about-contents h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $text-muted;
+    margin-top: 2.25rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.eyebrow {
+  color: $accent;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.lead-text {
+  font-size: 1.15rem;
+}
+
+.interest-list ul,
+ul.interest-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    padding: 0.35rem 0;
+
+    .bi {
+      color: $accent;
+      margin-right: 0.6rem;
+    }
+  }
+}
+
+// ---- Research cards -------------------------------------------------------
+.pub-card {
+  background: $card-surface;
+  border: 1px solid $card-border;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  }
+
+  .pub-banner img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+    background: #fff;
+    margin: 0;
+  }
+
+  .pub-body {
+    padding: 1.5rem 1.75rem 1.25rem;
+  }
+
+  .pub-meta {
+    color: $accent;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+
+  h2.pub-title {
+    font-size: 1.4rem;
+    line-height: 1.35;
+    margin: 0 0 0.5rem;
+
+    a { color: inherit; }
+    a:hover { color: $accent; text-decoration: none; }
+  }
+
+  .pub-authors {
+    color: $text-muted;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+
+    strong { color: $headings-color; font-weight: 600; }
+  }
+
+  .pub-links {
+    display: flex;
     flex-wrap: wrap;
-    border: 0 !important;
-    min-height: 3em;
-    //font-family: $footer-font-family;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
 
-    a {
-        color: $primary;
+  details {
+    border-top: 1px solid $card-border;
+    padding-top: 0.75rem;
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: $headings-color;
+      font-size: 0.95rem;
     }
 
-    .faux-block {
-        display: block;
-        padding-bottom: 0.4em;
+    p {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
     }
+  }
+}
 
-    // In the default Quarto template, .nav-footer-center has position: absolute 
-    // turned on, which makes the div not be a flex item
-    // This changes that so that it *is* a flex item
-    .nav-footer-center {
-        text-align: center;
-        position: inherit;
-        margin-top: 0;
+// ---- Blog listing ---------------------------------------------------------
+.quarto-listing-default .quarto-post {
+  border-bottom: 1px solid $border-color;
+  padding: 1.5rem 0;
 
-        @media (max-width: map-get($grid-breakpoints, md)) {
-            margin-top: 0.5em;
-            margin-bottom: 1.5em;
-        }
-    }
+  .listing-title {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
 
-    // When the screen is medium or smaller, make each footer chunk be 100% width 
-    // and centered; otherwise make them be 33% width and left/right/centerd
-    .nav-footer-left,
-    .nav-footer-right,
-    .nav-footer-center {
-        text-align: center;
-        width: 100%;
-        min-height: 2em;
-    }
+  .thumbnail img {
+    border-radius: $border-radius;
+  }
+}
 
-    @media (min-width: map-get($grid-breakpoints, md)) {
-        .nav-footer-left {
-            text-align: left;
-        }
+.listing-no-matching {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: $text-muted;
+  background: $soft-surface;
+  border: 1px dashed $card-border;
+  border-radius: $border-radius-lg;
+}
 
-        .nav-footer-right {
-            text-align: right;
-        }
+// ---- Vanlife embed --------------------------------------------------------
+.embed-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.5rem 0 1rem;
 
-        .nav-footer-left,
-        .nav-footer-right,
-        .nav-footer-center {
-            flex: 1 1 33%;
-        }
-    }
+  h1 {
+    margin: 0;
+    font-size: 2.2rem;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+    color: $text-muted;
+  }
+}
+
+.embed-frame {
+  border: 1px solid $card-border;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  background: $soft-surface;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: calc(100vh - 230px);
+    min-height: 560px;
+    border: 0;
+  }
+}
+
+// ---- CV -------------------------------------------------------------------
+.cv-embed {
+  border: 1px solid $card-border;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+// ---- Footer ---------------------------------------------------------------
+.nav-footer {
+  border-top: 1px solid $border-color !important;
+  font-size: 0.9rem;
+  min-height: 3.5em;
+
+  a { color: $footer-fg; }
+  a:hover { color: $accent; }
 }

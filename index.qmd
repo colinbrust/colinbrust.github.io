@@ -1,23 +1,53 @@
 ---
+pagetitle: "Colin Brust"
 about:
-  template: jolla
+  template: trestles
   id: about-block
   image: "img/my_image.jpg"
+  image-shape: round
+  image-width: 14em
   links:
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/colinbrust/
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/colin-brust/
     - icon: envelope
       text: Email
-      href: "mailto:colin.brust@gmail.com"  
+      href: "mailto:colin.brust@gmail.com"
+    - icon: file-earmark-text
+      text: Resume
+      href: cv/index.qmd
 ---
 
 ::: {#about-block}
+
+[Data Specialist · Montana Climate Office]{.eyebrow}
+
+# Hi, I'm Colin.
+
+::: {.lead-text}
+I'm a data specialist at the [Montana Climate Office](https://climate.umt.edu/) in Missoula, Montana. I build tools that make climate and weather data easy to access across the state, including our [Mesonet API](https://mesonet.climate.umt.edu/api/docs/) and [dashboard](https://mesonet.climate.umt.edu/dash/).
 :::
 
-My name is Colin Brust and I'm a data specialist at the [Montana Climate Office](https://climate.umt.edu/) in Missoula, Montana. My work includes improving and developing our [API](https://mesonet.climate.umt.edu/api/docs/) and [dashboard](https://mesonet.climate.umt.edu/dash/) to make climate and weather data easily accessible across Montana. I prefer using Python and R for most of my projects, but am working on branching out! 
+I mostly work in Python and R, and I'm always branching out. When I'm not writing code, I'm usually rock climbing, trail running, or living out of a van somewhere in the West.
 
-In my free time, I enjoy rock climbing and trail running in the mountains around Montana. I'm just using this website as a place to put random ideas regarding code, research and outdoor recreation! 
+## What I work on
+
+::: {.interest-list}
+- <i class="bi bi-cloud-sun"></i> Climate & weather data infrastructure
+- <i class="bi bi-diagram-3"></i> APIs, dashboards, and data pipelines
+- <i class="bi bi-globe"></i> Remote sensing, drought & soil moisture research
+- <i class="bi bi-cpu"></i> Machine learning for environmental forecasting
+:::
+
+## Around the site
+
+::: {.interest-list}
+- <i class="bi bi-journal-text"></i> [Research](research/index.qmd): peer-reviewed work on drought forecasting and evapotranspiration
+- <i class="bi bi-pencil-square"></i> [Blog](blog/index.qmd): notes on code, data, and the outdoors
+- <i class="bi bi-signpost-split"></i> [Vanlife](van-life.qmd): where the van has been lately
+:::
+
+:::

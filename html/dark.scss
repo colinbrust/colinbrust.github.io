@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+
+// Dark-mode overrides, layered on top of styles.scss
+$accent:       #2dd4bf;
+$accent-hover: #5eead4;
+
+$body-bg:        #0b1120;
+$body-color:     #cbd5e1;
+$headings-color: #f1f5f9;
+$text-muted:     #94a3b8;
+$border-color:   #1e293b;
+
+$card-surface: #111827;
+$card-border:  #1f2937;
+$soft-surface: #111827;
+
+$navbar-bg: rgba(11, 17, 32, 0.85);
+$navbar-fg: #cbd5e1;
+$navbar-hl: $accent;
+
+$footer-bg: $body-bg;
+$footer-fg: #94a3b8;
+
+$code-bg: #1e293b;
+$code-color: #e2e8f0;
+
+$link-color: $accent;
+$link-hover-color: $accent-hover;

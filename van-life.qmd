@@ -1,0 +1,21 @@
+---
+pagetitle: "Vanlife"
+description: "Following the van around the West."
+page-layout: full
+---
+
+```{=html}
+<div class="embed-header">
+  <div>
+    <h1>Vanlife</h1>
+    <p>Life on the road around the American West: where we have been, and what we got up to.</p>
+  </div>
+  <a class="btn btn-primary" href="https://colinbrust.com/vanlife/" target="_blank" rel="noopener">
+    Open the full site&ensp;<i class="bi bi-box-arrow-up-right"></i>
+  </a>
+</div>
+
+<div class="embed-frame">
+  <iframe src="https://colinbrust.com/vanlife/" title="Vanlife" loading="lazy" allowfullscreen></iframe>
+</div>
+```
