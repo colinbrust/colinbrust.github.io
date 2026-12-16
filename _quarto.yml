@@ -69,7 +69,9 @@ execute:
 
 format:
   html:
-    theme: [darkly, html/styles.scss]
+    theme:
+      light: [cosmo, html/styles.scss, html/light.scss]
+      dark: [darkly, html/styles.scss]
     page-layout: full
     toc: false
     code-link: true
@@ -78,3 +80,4 @@ format:
     reference-location: margin
     footnotes-hover: true
     smooth-scroll: true
+    include-in-header: html/color-scheme.html

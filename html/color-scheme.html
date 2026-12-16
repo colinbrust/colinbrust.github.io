@@ -1,0 +1,45 @@
+<script>
+// Light/dark mode that follows the system setting until the visitor uses the
+// navbar toggle. Quarto 1.2's own toggle always starts in light mode, so this
+// feeds it the system preference through the localStorage key it reads.
+(function () {
+  var KEY = "quarto-color-scheme";        // Quarto's key: "default" = light, "alternate" = dark
+  var EXPLICIT = "cb-color-scheme-explicit"; // set once the visitor clicks the toggle
+  var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  var store;
+  try { store = window.localStorage; } catch (e) { return; }
+  if (!store || location.protocol === "file:") return;
+
+  var explicit = store.getItem(EXPLICIT) === "1";
+  if (!explicit) store.setItem(KEY, mq && mq.matches ? "alternate" : "default");
+
+  // Enable the dark stylesheets now, before first paint, so dark-mode visitors
+  // don't see a flash of the light theme. Like Quarto, only the dark sheets are
+  // switched: they layer over the light ones, which must stay enabled because
+  // switching back to light only turns the dark sheets off.
+  if (store.getItem(KEY) === "alternate") {
+    var links = document.querySelectorAll("link.quarto-color-scheme.quarto-color-alternate");
+    for (var i = 0; i < links.length; i++) links[i].rel = "stylesheet";
+  }
+
+  window.addEventListener("load", function () {
+    var quartoToggle = window.quartoToggleColorScheme;
+    if (!quartoToggle) return;
+    // A click on the navbar toggle is an explicit choice: remember it.
+    window.quartoToggleColorScheme = function () {
+      store.setItem(EXPLICIT, "1");
+      quartoToggle();
+    };
+    // Follow live system changes until the visitor has chosen.
+    if (mq) {
+      var onChange = function (e) {
+        if (store.getItem(EXPLICIT) === "1") return;
+        var isDark = store.getItem(KEY) === "alternate";
+        if (e.matches !== isDark) quartoToggle();
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
+  });
+})();
+</script>

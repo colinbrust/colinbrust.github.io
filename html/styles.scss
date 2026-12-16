@@ -3,17 +3,27 @@
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
 
 // ---- Palette ----------------------------------------------------------------
-$void:      #05070d;   // page background
-$ink-1:     #e6edf7;   // headings
-$ink-2:     #a9b4c6;   // body text
-$ink-3:     #6b778c;   // muted
-$line:      rgba(148, 163, 184, 0.14);
-$glass:     rgba(255, 255, 255, 0.035);
-$glass-hi:  rgba(255, 255, 255, 0.06);
+// Dark values. Every palette value is !default so html/light.scss (listed
+// after this file for the light theme) can swap in light-mode values.
+$void:      #05070d !default;   // page background
+$ink-1:     #e6edf7 !default;   // headings
+$ink-2:     #a9b4c6 !default;   // body text
+$ink-3:     #6b778c !default;   // muted
+$tint:      #ffffff !default;   // overlay colour for glass, borders, frames
+$line:      rgba(148, 163, 184, 0.14) !default;
+$glass:     rgba($tint, 0.035) !default;
+$glass-hi:  rgba($tint, 0.06) !default;
+$sunk:      rgba(0, 0, 0, 0.35) !default;   // recessed fields (window url bar)
+$shadow:    rgba(0, 0, 0, 0.6) !default;
+$panel:     #0b1020 !default;               // dropdowns, search overlay
+$grad-start: #ffffff !default;              // first stop of gradient titles
+$grid-line: rgba(148, 163, 184, 0.06) !default;
 
-$cyan:   #22d3ee;
-$violet: #a78bfa;
-$mint:   #34d399;
+$cyan:   #22d3ee !default;
+$violet: #a78bfa !default;
+$mint:   #34d399 !default;
+$cyan-hi:   #67e8f9 !default;   // hover shades
+$violet-hi: #c4b5fd !default;
 
 $primary:   $cyan;
 $secondary: $ink-3;
@@ -37,19 +47,19 @@ $headings-font-weight: 600;
 // ---- Links ------------------------------------------------------------------
 $link-color: $cyan;
 $link-decoration: none;
-$link-hover-color: #67e8f9;
+$link-hover-color: $cyan-hi;
 $link-hover-decoration: none;
 
 // ---- Chrome -----------------------------------------------------------------
-$navbar-bg: rgba(5, 7, 13, 0.55);
+$navbar-bg: rgba($void, 0.55);
 $navbar-fg: $ink-2;
 $navbar-hl: $ink-1;
 $footer-bg: transparent;
 $footer-fg: $ink-3;
 
-$code-bg: rgba(255, 255, 255, 0.06);
-$code-color: #c4b5fd;
-$code-block-bg: rgba(255, 255, 255, 0.03);
+$code-bg: rgba($tint, 0.06);
+$code-color: #c4b5fd !default;
+$code-block-bg: rgba($tint, 0.03);
 
 $border-radius: 0.6rem;
 $border-radius-lg: 1rem;
@@ -57,9 +67,9 @@ $btn-border-radius: 999px;
 $btn-border-radius-sm: 999px;
 $btn-border-radius-lg: 999px;
 
-$input-bg: rgba(255, 255, 255, 0.04);
+$input-bg: rgba($tint, 0.04);
 $input-color: $ink-1;
-$dropdown-bg: #0b1020;
+$dropdown-bg: $panel;
 
 
 /*-- scss:rules --*/
@@ -90,8 +100,8 @@ body::before {
   pointer-events: none;
   z-index: 0;
   background-image:
-    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+    linear-gradient($grid-line 1px, transparent 1px),
+    linear-gradient(90deg, $grid-line 1px, transparent 1px);
   background-size: 64px 64px;
   -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 30%, transparent 80%);
   mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 30%, transparent 80%);
@@ -99,7 +109,7 @@ body::before {
 
 #quarto-content, .nav-footer { position: relative; z-index: 1; }
 
-::selection { background: rgba($cyan, 0.3); color: #fff; }
+::selection { background: rgba($cyan, 0.3); color: $ink-1; }
 
 h1, h2, h3, h4, .title {
   letter-spacing: -0.03em;
@@ -113,7 +123,7 @@ strong { color: $ink-1; }
 .mono { font-family: $font-family-monospace; }
 
 .grad-text {
-  background: linear-gradient(100deg, #fff 10%, $cyan 45%, $violet 85%);
+  background: linear-gradient(100deg, $grad-start 10%, $cyan 45%, $violet 85%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -133,7 +143,7 @@ strong { color: $ink-1; }
 // Navbar
 // ============================================================================
 .navbar {
-  background: rgba(5, 7, 13, 0.55) !important;
+  background: rgba($void, 0.55) !important;
   backdrop-filter: blur(16px) saturate(160%);
   -webkit-backdrop-filter: blur(16px) saturate(160%);
   border-bottom: 1px solid $line;
@@ -193,10 +203,10 @@ strong { color: $ink-1; }
 
 // Search overlay
 .aa-DetachedOverlay, .aa-Panel {
-  --aa-background-color-rgb: 11, 16, 32;
-  --aa-input-background-color-rgb: 11, 16, 32;
-  --aa-text-color-rgb: 230, 237, 247;
-  --aa-primary-color-rgb: 34, 211, 238;
+  --aa-background-color-rgb: #{red($panel)}, #{green($panel)}, #{blue($panel)};
+  --aa-input-background-color-rgb: #{red($panel)}, #{green($panel)}, #{blue($panel)};
+  --aa-text-color-rgb: #{red($ink-1)}, #{green($ink-1)}, #{blue($ink-1)};
+  --aa-primary-color-rgb: #{red($cyan)}, #{green($cyan)}, #{blue($cyan)};
 }
 
 // ============================================================================
@@ -208,7 +218,7 @@ strong { color: $ink-1; }
   .title {
     font-size: clamp(2.6rem, 5vw, 4rem);
     font-weight: 700;
-    background: linear-gradient(100deg, #fff 20%, $cyan 60%, $violet 95%);
+    background: linear-gradient(100deg, $grad-start 20%, $cyan 60%, $violet 95%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -251,12 +261,12 @@ strong { color: $ink-1; }
   color: $void !important;
   border: 0;
   background: linear-gradient(100deg, $cyan, $violet);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08) inset, 0 8px 28px -8px rgba($cyan, 0.6);
+  box-shadow: 0 0 0 1px rgba($tint, 0.08) inset, 0 8px 28px -8px rgba($cyan, 0.6);
 
   &:hover, &:focus {
     color: $void !important;
-    background: linear-gradient(100deg, #67e8f9, #c4b5fd);
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15) inset, 0 12px 36px -8px rgba($violet, 0.7);
+    background: linear-gradient(100deg, $cyan-hi, $violet-hi);
+    box-shadow: 0 0 0 1px rgba($tint, 0.15) inset, 0 12px 36px -8px rgba($violet, 0.7);
   }
 }
 
@@ -279,7 +289,7 @@ strong { color: $ink-1; }
 // ============================================================================
 %glass-panel {
   position: relative;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+  background: linear-gradient(180deg, rgba($tint, 0.045), rgba($tint, 0.015));
   border: 1px solid $line;
   border-radius: $border-radius-lg;
   backdrop-filter: blur(10px);
@@ -467,7 +477,7 @@ strong { color: $ink-1; }
     aspect-ratio: 1;
     object-fit: cover;
     border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba($tint, 0.12);
     filter: unquote("saturate(0.95) contrast(1.03)");
   }
 
@@ -479,7 +489,7 @@ strong { color: $ink-1; }
     padding: 0.35rem 0.75rem;
     border-radius: 999px;
     border: 1px solid $line;
-    background: rgba(5, 7, 13, 0.75);
+    background: rgba($void, 0.75);
     backdrop-filter: blur(8px);
     white-space: nowrap;
 
@@ -824,10 +834,10 @@ a.explore-card {
     gap: 0.9rem;
     padding: 0.7rem 1rem;
     border-bottom: 1px solid $line;
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba($tint, 0.03);
 
     .dots { display: flex; gap: 0.4rem; }
-    .dots span { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: rgba(255, 255, 255, 0.15); }
+    .dots span { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: rgba($tint, 0.15); }
     .dots span:nth-child(1) { background: #f87171; }
     .dots span:nth-child(2) { background: #fbbf24; }
     .dots span:nth-child(3) { background: $mint; }
@@ -839,7 +849,7 @@ a.explore-card {
       color: $ink-3;
       padding: 0.3rem 0.9rem;
       border-radius: 999px;
-      background: rgba(0, 0, 0, 0.35);
+      background: $sunk;
       border: 1px solid $line;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -892,7 +902,7 @@ code, pre, kbd, samp {
 }
 
 div.sourceCode, pre.sourceCode {
-  background: rgba(255, 255, 255, 0.03) !important;
+  background: rgba($tint, 0.03) !important;
   border: 1px solid $line !important;
   border-radius: $border-radius !important;
 }
@@ -1009,7 +1019,7 @@ main.content details.fn-box {
 
   .pc-frame {
     height: var(--pc-h);
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba($tint, 0.03);
     border: 1px solid $line;
     border-radius: $border-radius;
     overflow: hidden;
@@ -1055,21 +1065,52 @@ main.content details.fn-box {
   }
 }
 
-// Captions: carousel slides and single blog-post figures share one style,
-// sitting just under the photo
+// Captions: carousel slides, single blog-post figures and hand-written HTML
+// <figure> blocks (used for captions with lists) share one style, sitting
+// just under the photo
 .photo-carousel .pc-caption,
-main.content .quarto-figure figcaption.figure-caption {
+main.content .quarto-figure figcaption.figure-caption,
+main.content figure.figure > figcaption.figure-caption {
   // Outlined box, a shade lighter than the page
   margin: 0.6rem 0 0;
   padding: 0.55rem 0.85rem;
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba($tint, 0.045);
+  border: 1px solid rgba($tint, 0.12);
   border-radius: $border-radius;
   font-size: 0.88rem;
   line-height: 1.5;
   text-align: left;
   color: $ink-2;
   p { margin: 0; }
+  // Multi-part captions (paragraphs and lists) need some space between parts
+  p + p, p + ul, p + ol, ul + p, ol + p, ul + ol, ol + ul { margin-top: 0.6rem; }
+  ul, ol { margin-bottom: 0; padding-left: 1.25rem; }
+  // Footnote boxes in captions: the body-text style pulls the box up under
+  // its paragraph, which overlaps here because caption paragraphs have no margin
+  details.fn-box { margin-top: 0.6rem; margin-bottom: 0.6rem; }
+}
+
+// Lists with hand-picked labels (1., 2., 1a., ...): write
+// <ol class="labelled-list"><li data-label="1a.">...</li></ol>
+ol.labelled-list {
+  list-style: none;
+  padding-left: 2.25rem !important;
+
+  li { position: relative; }
+  li::before {
+    content: attr(data-label);
+    position: absolute;
+    left: -2.25rem;
+    width: 1.9rem;
+    text-align: right;
+  }
+}
+
+// Hand-written HTML figures: same spacing as Quarto's figures
+main.content > figure.figure,
+main.content section > figure.figure {
+  display: block;
+  margin: 2rem 0 2.25rem;
 }
 
 main.content .quarto-figure {
@@ -1128,9 +1169,9 @@ main.content .quarto-figure {
   width: 288px;
   border: 1px solid $line;
   border-radius: $border-radius;
-  background: rgba(5, 7, 13, 0.92);
+  background: rgba($void, 0.92);
   backdrop-filter: blur(12px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 12px 40px $shadow;
   overflow: hidden;
 
   &[hidden] { display: none; }

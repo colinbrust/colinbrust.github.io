@@ -12,11 +12,40 @@ The day started with a 5 AM alarm, a packet of instant coffee and a quick bowl o
 
 The Enchantment Traverse is an 18-mile stretch of trail just outside Leavenworth, Washington, with around 5,000 feet of elevation gain and 7,000 feet of descent if you travel from north to south as I did. The first five miles of the route steadily ascends through forest that gradually thins until you reach Colchuck Lake at tree line. I had read in some recent AllTrails posts that there were quite a few downed trees on the trail that were yet to be cleared. Being a seasoned explorer of Montana’s Bitterroot trails, most of which lack regular maintenance, I figured it couldn’t be too bad, and decided to count the downed trees I came across. It turned out that it could indeed be that bad, with over 100 downed trees across the trail by the time I made it above treeline. After passing Colchuck Lake, the trail more or less disappears and you begin a 2,000 foot scramble up a talus field towards Asgard Pass. On my way up to the pass, I came across three climbers loaded with big packs full of climbing gear who must have left at four in the morning in an attempt to climb Acid Baby, an eight pitch 5.10+ on a prominent tower to the hikers left of Asgard pass. In the brief chat I had with them, their stoke and passion to just have an awesome day in the mountains reminded me of myself in my college years, when I would go on big alpine adventures with Bryson.
 
+![The trail on the way up to Colchuck Lake](trail.jpeg)
+![A trickle of water through the trees early in the day](trickle.jpeg)
+![The first view of the day as I approached treeline](view.jpeg)
 ![Colchuck Lake, with Asgard Pass visible in the notch above. Acid Baby climbs one of the faces to the left of the pass.](colchuck_lake.jpeg)
+![Asgard Pass from below. Steep and cold!](pass_from_below.jpeg)
 
 As I passed the climbers and continued towards the top of the pass, I thought about me and Bryson’s first big backcountry outing. We had long talked about climbing My Mom’s Muscle Shirt, an 8-pitch 5.10+ on the Flathead Buttress in Blodgett Canyon, an hour south of where we went to college in Missoula. Our first attempt of the route was in April of 2017. It was a week or so before final exams, and Bryson coaxed me away from studying and convinced me that it would be a good idea to give it a shot, seeing as there was no rain in the forecast and it was looking to be a cool sunny day. We left early in the morning and made good time on the rather long and steep approach to the buttress. We opted to go for a fast and light ascent, only bringing a small pack with 2L of water and some snacks. I ripped up the first pitch and then Bryson took the second. As I followed up the second pitch I was blown away that Bryson had let it so fearlessly. Bryson was the type of climber who would go bolt-to-bolt on a hard sport climb, proclaiming that clipping bolts just wasn’t his thing, only to walk up an equally difficult trad route and call it soft because there were such good jams the whole way. The climbing consisted of balancing on sloping edges and placing protection in little pods. In my subsequent ascents of the route, I have always been wigged out on this pitch and to this day I’m amazed that Bryson led it so casually. 
 
 Everything was going great as we approached the big ledge before the fourth pitch, where you can have a nice break before heading up towards the crux pitches. As I racked up for the fourth pitch offwidth, one of our ropes, which we had neatly stacked on the ledge, started to slither away and fall down the cliff. While this wasn’t an immediate concern, seeing as the rope was clipped to our anchor, it quickly became an issue when it perfectly wrapped itself around the trunk of a large tree 70 meters below, making it impossible to pull it up. We rock paper scissored for who would have to deal with the situation and luck sided with Bryson that day. To free the rope, I had to rappel its entire length and unwrap it from the tree. Easy. Not easy? Ascending 70 meters of rope on a gently overhanging wall with nothing but a GriGri, prussik and double-length sling. For the uninitiated, see Figure 1. Needless to say, I arrived back at our ledge exhausted and thirsty. I would have been ok with bailing right then and there, but Bryson’s evergreen stoke motivated me to keep going. I downed a few big chugs of water and quested up the next pitch. Bryson followed and we regrouped beneath the crux pitch, which was Bryson’s to lead. The only memory I have from the pitch is Bryson climbing around a corner and out of sight. A few minutes later, I’m hoisted up as Bryson takes a fall at the route’s crux. The response to my standard “You all good?” is “YEAH!!! THIS CLIMB IS AWESOME!!!” Despite the fall, Bryson was ecstatic when I eventually climbed up to meet him at the top of the pitch. Unfortunately, a good attitude can only get you so far. By the time we arrived above the crux pitch, we had run out of water and we were both quite parched. Regardless, we decided to try and tag the summit, as we were only two pitches away. It was my turn to lead, so I started up the next pitch, which quickly shut me down. The long day, lack of water, and relative lack of experience at big multi-pitch outings like this had shut me down. I lowered back down to the anchor and Bryson gave it a go, only to reach the same result (with bonus bicep cramps). We decided it would be best to bail, and rappelled back to the ground, determined to come back another day and get to the top. 
+
+<figure class="figure">
+<img src="ascend_rope.jpg" class="img-fluid figure-img" style="width: 50%; display: block; margin: 0 auto;" alt="Drawing of how to ascend a rope with a GriGri, prussik and sling">
+<figcaption class="figure-caption">
+
+Figure 1: How to Ascend a Rope: Gumby[^1] Edition. Definitions:
+
+- **GriGri:** A belay device that looks more or less identical to my drawing.
+- **Prussik:** A friction hitch that is created by looping a piece of cordage around a rope a few times. When the loose end of the hitch is pulled, it grips the rope and can hold your body weight. When you grasp the hitch itself, it can be slid up or down the rope.
+- **Sling:** A loop of nylon webbing.
+- **Rope:** A rope.
+
+1. Secure prusik, attach a double-length sling to the prusiks loop, remember to smile :)
+2. Step into sling and step up, introducing slack. Try hard!
+3. Pull slack through grigri to capture your progress (while standing in the sling).
+4. Grip rope and prusik. Slide prusik up the rope.
+5. Repeat process 1 to 486 times, depending on the length of rope you are ascending.
+6. When you are done, cry tears of joy, vomit from overexertion or give thanks that you are done. Or do all three!
+
+If for some reason this flawless drawing isn't getting the point across, here is a YouTube video demonstrating the technique. Of course, I couldn't find a video with the exact setup I explained, so just pretend that instead of an ascender, he has a prusik on the rope. <a href="https://www.youtube.com/watch?v=2pkAnB-hQQw" target="_blank" rel="noopener noreferrer">How to Ascend a Rope</a>
+
+*Not actual advice! Drawings not do scale! Exact reproduction of these steps may lead to frustration, head scratching or tears.
+
+</figcaption>
+</figure>
 
 As I started my run down from Asgard Pass, rotating between podcasts and songs starting with the letter A, I was blown away by the mountains and landscape around me. The high country surrounding the pass was still completely covered in snow, and navigation required a combination of GPS and following the tall wooden posts stuck along the trail to help hikers navigate when the trail is still snowed in. As I made my way past the snow-covered outcroppings and iced-over lakes, the prominent jagged form of Prussik Peak came into view to my left. The impressive tower hosts a number of big alpine rock climbs. The setting, remoteness and scale of rock brought me back to the summer of 2017, when Bryson and I spent a weekend climbing in Washington Pass.
 
@@ -28,17 +57,33 @@ The main objective of the trip was to climb the Liberty Crack, a 1,200 foot gran
 
 [^4]: Unlike free climbing (making your way up the rock under the power of your hands and feet, protected by a rope), when aid climbing, you clip a nylon ladder to a piece of gear fixed to the wall and make progress by stepping on the ladder, placing a piece of gear higher, and repeating.
 
-"What are you guys planning to get on?" The cashier asks as we plop a rope,two aiders, a bag of chalk and a rack of micronuts onto the counter. "We were hoping to do the Liberty Crack" one of us replies. The cashier goes bug-eyed, incredulous that these two gumbies[^1] buying 3/4 of the route's required gear would have a snowball's chance in hell even hiking to the base of the climb. "The Liberty Crack!?!? Hmm. Good luck with that!" Were we gumbies? No doubt. Were we going to prove that cashier wrong. You bet your ass we were.
+"What are you guys planning to get on?" The cashier asks as we plop a rope,two aiders, a bag of chalk and a rack of micronuts onto the counter. "We were hoping to do the Liberty Crack" one of us replies. The cashier goes bug-eyed, incredulous that these two gumbies buying 3/4 of the route's required gear would have a snowball's chance in hell even hiking to the base of the climb. "The Liberty Crack!?!? Hmm. Good luck with that!" Were we gumbies? No doubt. Were we going to prove that cashier wrong. You bet your ass we were.
 
 [^1]: Gumby (n) - ˈgəm-bē: A inexperienced and helpless climber that often does needlessly complex or stupid things. Example(s): "That gumby is climbing Shoshone (A 4-pitch 5.8) with a backpacking backpack on!" or "That poor gumby! His approach shoe just fell off his harness and flew off the cliff" At the end of the 2,000 foot Inti Watana, requiring a 2 hour hike out in the dark, forcing the gumby to do the entire hike in his climbing shoe, or "That guy was talking a big game about onsighting that route, but he took at every bolt and is on the verge of tears complaining about how stupid the route is. What a gumby!" As a climber struggles up After Shock (11c) in Vantage, WA, despite never having successfully completed a 5.11 in his life." All of which may or may not be derived from personal experience.
 
-The next day, we set out to vindicate ourselves. The day went by in a blur, with only three or four special moments breaking through the fog:
+The next day, we set out to vindicate ourselves. The day went by in a blur, with only a handful of special moments breaking through the fog:
 
 - Bryson flies up the first pitch, leaving the snowfield on the ground far behind. 
 - I aid climb through the Lithuanian Lip, a horizontal roof with only a thin seam in the back of it. Placing a piece, stepping in my aid ladder, placing another piece, repeat. 
-- A few pitches later, Bryson climbs up to meet me at the belay. "Beers on you tonight!" "What do you mean?" "You dropped the whole rack of nuts!"[^2] He explains that as I unclipped the carabiner holding the nuts from my harness, a majority of the nuts flew off. I look down to confirm. Two sad, lonely nuts remain. After minutes of profuse apologies, offers of repayment, promises to go search for the nuts at the base of the cliff, Bryson is stern with me. "Stop apologizing. It just happens. Buy some beer for us tonight and we'll call it even." 
+- A few pitches later, Bryson climbs up to meet me at the belay. "Beers on you tonight!" "What do you mean?" "You dropped the whole rack of nuts!"[^2] He explains that as I unclipped the carabiner holding the nuts from my harness, a majority of the nuts flew off. I look down to confirm. Two sad, lonely nuts remain. After minutes of profuse apologies, offers of repayment, promises to go search for the nuts at the base of the cliff, Bryson is stern with me. "Stop apologizing. It just happens. Buy some beer for us tonight and we'll call it even."
+
+<figure class="figure">
+<img src="rack_nuts.jpg" class="img-fluid figure-img" style="width: 50%; display: block; margin: 0 auto;" alt="Drawing of how to properly rack nuts on a harness">
+<figcaption class="figure-caption">
+Figure 2: How To/Not To Rack Nuts
+
+<ol class="labelled-list">
+<li data-label="1.">Carabiner is clipped upside down onto the gear loop.</li>
+<li data-label="2.">Because of the carabiner's orientation, the nuts are able to easily slide off the carabiner and into the abyss when removed from the gear loop.</li>
+<li data-label="1a.">Carabiner is clipped correctly to the gear loop.</li>
+<li data-label="2a.">When removed from the harness, the nuts are secured in place by the carabiner's gate.</li>
+</ol>
+
+</figcaption>
+</figure>
+
 - I venture up pitch 9, which Mountain Project describes as a "long excellent pitch up a left facing corner and slab with some beautiful moments of exposure". I don't know if I would describe the moments of exposure as "beautiful". I recall being halfway up the pitch, both legs shaking from fear, fatigue and overexertion, only to look down and see me nearest piece of protection, an orange Metolious TCU, work its way out of the crack and skitter down the rope. **Plus another point to the cashier**. After a few minutes of profanity and fumbling, I manage to get in some more protection and safely make it to the next belay.
-- A few pitches later, the summit is within sight. We untie from the rope on a big ledge and scramble up the easy terrain to the tower's summit. **Plus 8,000 points to Bryson and Colin. For those of you keeping score at home, the final tally is Cashier: 2, Colin and Bryson: 8,000**. My first thought as we proudly stand on the summit is "We proved that dumb cashier wrong". Bryson's first instinct, being a much more thoughtful and mature individual, is to thank the rock for letting us climb it. So, after taking in the view, we both kneel down and give the rock a smooch in thanks, then stand up and shout at the top of our lungs "WE DID IT!!!"[^3], hoping the cashier can hear us in his store, miles away. That night, we sat around a small campfire, reminiscing about what a great day we had, while sipping the beers I bought at the gas station.
+- A few pitches later, the summit is within sight. We untie from the rope on a big ledge and scramble up the easy terrain to the tower's summit. **Plus 8,000 points to Bryson and Colin. For those of you keeping score at home, the final tally is Cashier: 2, Colin and Bryson: 8,000**. My first thought as we proudly stand on the summit is "We proved that cashier wrong". Bryson's first instinct, being a much more thoughtful and mature individual, is to thank the rock for letting us climb it. So, after taking in the view, we both kneel down and give the rock a smooch in thanks, then stand up and shout at the top of our lungs "WE DID IT!!!"[^3], hoping the cashier can hear us in his store, miles away. That night, we sat around a small campfire, reminiscing about what a great day we had, while sipping the beers I bought at the gas station.
 
 [^2]: These were the nuts purchased the day before at the gear shop. Retail value: Far more than a college student wants to pay. **Plus one point to the cashier**.
 [^3]: It is possible we shouted something more profane, but seeing as I don't remember the exact phrase, I'm taking the creative liberty to assume Bryson's maturity won out.
@@ -48,6 +93,9 @@ The next day, we set out to vindicate ourselves. The day went by in a blur, with
 ![Me or Bryson (not sure) leading a pitch higher up on the route](leading.JPG)
 ![Me (left) and Bryson (right) posing for a summit selfie](summit_selfie.JPG)
 
-The rest of my run through the Enchantments was filled with postholing through three miles of snow, navigating mucky trails, and ducking, climbing or circumnavigating a total of 264 downed trees. Despite the physical difficulties, the day went by in a breeze. By the time I reached Snow Lakes a few miles from the finish, I had stopped listening to music and podcasts alltogether. The memories of adventures with a good friend brought me more than enough joy and motivation to carry me through the day with a good attitude. I thought back to our eventual  ascent of My Mom's Muscle Shirt, climbing Shoshone Spire on election day in 2016 in which we couldn't depart until Bryson verified that I had dropped off my ballot, and countless other adventures together.
+The rest of my run through the Enchantments was filled with postholing through three miles of snow, navigating mucky trails, and ducking, climbing or circumnavigating a total of 264 downed trees. Despite the physical difficulties, the day went by in a breeze. By the time I reached Snow Lakes a few miles from the finish, I had stopped listening to music and podcasts altogether. The memories of adventures with a good friend brought me more than enough joy and motivation to carry me through the day with a good attitude. I thought back to our eventual ascent of My Mom's Muscle Shirt, climbing Shoshone Spire on election day in 2016 in which we couldn't depart until Bryson verified that I had dropped off my ballot, and countless other adventures together.
 
-Bryson passed away in a climbing accident in Alaska’s Mendenhall Towers in 2019. Even though I can no longer go out and practice being a gumby in the mountains with him, I still get to reminisce and relive the experiences we had together when I'm adventuring outside. 
+![One of the many beautiful alpine lakes I encountered](pretty_lake.jpeg)
+![The view of Snow Lake as I descended](snow_lake.jpeg)
+
+Bryson passed away in a climbing accident in Alaska’s Mendenhall Towers in 2019. Even though I can no longer go out and practice being a gumby in the mountains with him, I still get to reminisce and relive the experiences we had together when I'm adventuring in the mountains. 
