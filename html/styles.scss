@@ -330,13 +330,11 @@ strong { color: $ink-1; }
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 4rem;
   align-items: center;
-  min-height: min(calc(100vh - 160px), 720px);
-  padding: 3rem 0 2rem;
+  padding: 3rem 0 1rem;
 
   @media (max-width: 900px) {
     grid-template-columns: 1fr;
     gap: 2.5rem;
-    min-height: 0;
     .hero-visual { order: -1; }
   }
 }
@@ -347,6 +345,9 @@ strong { color: $ink-1; }
 .hero-text > *:nth-child(4) { animation-delay: 0.24s; }
 .hero-text > *:nth-child(5) { animation-delay: 0.32s; }
 .hero-text > *:nth-child(6) { animation-delay: 0.40s; }
+
+// First section after the hero sits closer than the usual section spacing
+.hero + .section-label { margin-top: 2.5rem; }
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(18px); filter: blur(4px); }

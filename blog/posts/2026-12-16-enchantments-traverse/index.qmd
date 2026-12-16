@@ -1,9 +1,9 @@
 ---
-title: "Memories of High Places"
+title: "Memories in High Places"
 description: "A trip report of the Enchantments Traverse and reflections on time with a good friend"
-date: "2026-12-15"
-categories: [trip report]
-image: summit_selfie.jpg   # thumbnail for the Blog and Home listings
+date: "2026-12-16"
+categories: [trip report, reflection]
+image: summit_selfie.jpg 
 ---
 
 In the late 2000s, I would dive into my Christmas stocking and tear open birthday cards praying that there would be an iTunes gift card inside. With each card, I would spend hours sifting through iTunes and listening to 30 second samples, fussing over which album to buy. My iPod shuffle got loaded up with an assortment of artists from Bob Dylan to Led Zeppelin to Nirvana that I would enjoy on runs around the neighborhood or while laying in bed, rebelling and staying up past my bed time. With the advent of music streaming services, I went cold turkey on my beloved albums. They sat untouched for years, collecting digital dust while I shelled out money to Spotify to listen to whatever whenever. That is, until earlier this year, when Helen (my wife) and I ditched Spotify to make some more room in van-lifing budget. A fun quirk of this financial decision is that sometimes when I plug my phone into our van or wait too long to unpause my podcast, my phone decides: “Forget what he was listening to, this guy definitely wants to listen to his old iTunes library in alphabetical order.” Which is why the rage-inducing, scream-filled, heavy metal of A.D.D. by System of a Down []{.yt-play yt="1vXHbJJYwb0" title="A.D.D. by System of a Down"} blasts through my headphones or our car speakers when all I’m trying to do is be calmed by Ira Glass’s soothing voice… This is all just a long winded way of explaining why I was sliding on my butt through the snow with jagged mountains towering above me, listening to System of a Down at full blast as I made my way across the Enchantment Traverse in late May of this year. 
@@ -50,7 +50,7 @@ If for some reason this flawless drawing isn't getting the point across, here is
 As I started my run down from Asgard Pass, rotating between podcasts and songs starting with the letter A, I was blown away by the mountains and landscape around me. The high country surrounding the pass was still completely covered in snow, and navigation required a combination of GPS and following the tall wooden posts stuck along the trail to help hikers navigate when the trail is still snowed in. As I made my way past the snow-covered outcroppings and iced-over lakes, the prominent jagged form of Prusik Peak came into view to my left. The impressive tower hosts a number of big alpine rock climbs. The setting, remoteness and scale of rock brought me back to the summer of 2017, when Bryson and I spent a weekend climbing in Washington Pass.
 
 ![Some nice flowers I encountered near the pass](flower.jpeg)
-![My view of Prusik Peak](prusik_peak.jpeg)
+![My view of Prusik Peak](prussik_peak.jpeg)
 ![The snowy expanse I encountered after making it up the pass](snow.jpeg)
 
 The main objective of the trip was to climb the Liberty Crack, a 1,200 foot granite spire that requires a few hundred feet of aid climbing.[^4] In classic male college student fashion, the extent of our conversation leading up to the trip was along the lines of Bryson: “Hey, do you want to meet up at Wa Pass on July 23rd?”, Me: “Sure, see you then!” This simple conversation meant we were short just a few pieces of critical gear that was required for the climb, and that our first stop was the gear shop in nearby Winthrop. 
@@ -59,7 +59,7 @@ The main objective of the trip was to climb the Liberty Crack, a 1,200 foot gran
 
 "What are you guys planning to get on?" The cashier asks as we plop a rope,two aiders, a bag of chalk and a rack of micronuts onto the counter. "We were hoping to do the Liberty Crack" one of us replies. The cashier goes bug-eyed, incredulous that these two gumbies buying 3/4 of the route's required gear would have a snowball's chance in hell even hiking to the base of the climb. "The Liberty Crack!?!? Hmm. Good luck with that!" Were we gumbies? No doubt. Were we going to prove that cashier wrong. You bet your ass we were.
 
-[^1]: Gumby (n) - ˈgəm-bē: A inexperienced and helpless climber that often does needlessly complex or stupid things. Example(s): "That gumby is climbing Shoshone (A 4-pitch 5.8) with a backpacking backpack on!" or "That poor gumby! His approach shoe just fell off his harness and flew off the cliff" At the end of the 2,000 foot Inti Watana, requiring a 2 hour hike out in the dark, forcing the gumby to do the entire hike in his climbing shoe, or "That guy was talking a big game about onsighting that route, but he took at every bolt and is on the verge of tears complaining about how stupid the route is. What a gumby!" As a climber struggles up After Shock (11c) in Vantage, WA, despite never having successfully completed a 5.11 in his life." All of which may or may not be derived from personal experience.
+[^1]: Gumby (n) - ˈgəm-bē: A inexperienced and helpless climber that often does needlessly complex or stupid things. Example(s): "That gumby is climbing Shoshone (a 4-pitch 5.8) with a backpacking backpack on!" or "That poor gumby! His approach shoe just fell off his harness and flew off the cliff" At the end of the 2,000 foot Inti Watana, requiring a 2 hour hike out in the dark, forcing the gumby to do the entire hike in his climbing shoe, or "That guy was talking a big game about onsighting that route, but he took at every bolt and is on the verge of tears complaining about how stupid the route is. What a gumby!" As a climber struggles up After Shock (11c) in Vantage, WA, despite never having successfully completed a 5.11 in his life." All of which may or may not be derived from personal experience.
 
 The next day, we set out to vindicate ourselves. The day went by in a blur, with only a handful of special moments breaking through the fog:
 

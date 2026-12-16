@@ -25,8 +25,8 @@ listing:
       I mostly write Python and R, and I'm always branching out. Off the clock, I'm rock climbing, trail running, or living out of a van somewhere in the West.
     </p>
     <div class="hero-actions">
-      <a class="btn btn-glow" href="research/index.html">Explore research&ensp;<i class="bi bi-arrow-right"></i></a>
-      <a class="btn btn-ghost" href="blog/index.html">Read the blog</a>
+      <a class="btn btn-glow" href="blog/index.html">Read the blog&ensp;<i class="bi bi-arrow-right"></i></a>
+      <a class="btn btn-ghost" href="research/index.html">View research</a>
       <a class="btn btn-ghost" href="cv/index.html"><i class="bi bi-file-earmark-text"></i>&ensp;Resume</a>
     </div>
     <div class="hero-socials">
@@ -42,8 +42,7 @@ listing:
     </div>
   </div>
 </section>
-
-<div class="hud">
+<!-- <div class="hud">
   <div><div class="k">Role</div><div class="v">Data Specialist</div></div>
   <div><div class="k">Base</div><div class="v">Missoula, Montana</div></div>
   <div><div class="k">Stack</div><div class="v">Python · R</div></div>
@@ -56,7 +55,15 @@ listing:
   <div class="focus-card"><i class="bi bi-diagram-3"></i><h3>APIs, dashboards &amp; data pipelines</h3></div>
   <div class="focus-card"><i class="bi bi-globe"></i><h3>Remote sensing, drought &amp; soil moisture</h3></div>
   <div class="focus-card"><i class="bi bi-cpu"></i><h3>Machine learning for environmental forecasting</h3></div>
-</div>
+</div> -->
+
+<div class="section-label">Latest posts</div>
+```
+
+::: {#latest-posts}
+:::
+
+```{=html}
 
 <div class="section-label">Explore</div>
 <div class="explore-grid">
@@ -68,22 +75,18 @@ listing:
   <a class="explore-card" href="blog/index.html">
     <span class="idx">// BLOG</span><i class="bi bi-arrow-up-right arrow"></i>
     <h3>Blog</h3>
-    <p>Notes on code, climate data, and life outdoors.</p>
+    <p>Adventures, trip and race reports, coding projects, etc. </p>
   </a>
   <a class="explore-card" href="van-life.html">
     <span class="idx">// VANLIFE</span><i class="bi bi-arrow-up-right arrow"></i>
     <h3>Vanlife</h3>
-    <p>Where the van has been lately.</p>
+    <p>Our travels living in a van in 2026.</p>
   </a>
   <a class="explore-card" href="cv/index.html">
     <span class="idx">// RESUME</span><i class="bi bi-arrow-up-right arrow"></i>
     <h3>Resume</h3>
-    <p>My current CV. View it here or download a PDF.</p>
+    <p>My current resume.</p>
   </a>
 </div>
-
-<div class="section-label">Latest posts</div>
 ```
 
-::: {#latest-posts}
-:::
