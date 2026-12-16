@@ -61,14 +61,15 @@ website:
     right: |
       Built with [Quarto](https://quarto.org/)
 
+language:
+  listing-page-no-matches: "No posts yet. The first one is on its way."
+
 execute:
   freeze: true
 
 format:
   html:
-    theme:
-      light: [cosmo, html/styles.scss]
-      dark: [cosmo, html/styles.scss, html/dark.scss]
+    theme: [darkly, html/styles.scss]
     page-layout: full
     toc: false
     code-link: true

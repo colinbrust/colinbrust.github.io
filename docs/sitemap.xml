@@ -2,22 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://colinbrust.com/index.html</loc>
-    <lastmod>2026-12-15T22:16:45.177Z</lastmod>
+    <lastmod>2026-12-16T04:16:25.563Z</lastmod>
   </url>
   <url>
     <loc>https://colinbrust.com/research/index.html</loc>
-    <lastmod>2026-12-15T22:16:58.939Z</lastmod>
+    <lastmod>2026-12-16T04:08:32.526Z</lastmod>
   </url>
   <url>
     <loc>https://colinbrust.com/cv/index.html</loc>
-    <lastmod>2026-12-15T22:17:03.978Z</lastmod>
+    <lastmod>2026-12-15T23:40:31.136Z</lastmod>
   </url>
   <url>
     <loc>https://colinbrust.com/blog/index.html</loc>
-    <lastmod>2026-12-15T22:17:00.890Z</lastmod>
+    <lastmod>2026-12-16T04:16:26.108Z</lastmod>
+  </url>
+  <url>
+    <loc>https://colinbrust.com/blog/posts/2026-12-15-example-post/index.html</loc>
+    <lastmod>2026-12-15T23:42:07.428Z</lastmod>
   </url>
   <url>
     <loc>https://colinbrust.com/van-life.html</loc>
-    <lastmod>2026-12-15T22:17:02.466Z</lastmod>
+    <lastmod>2026-12-16T04:08:41.385Z</lastmod>
+  </url>
+  <url>
+    <loc>https://colinbrust.com/blog/posts/2026-12-15-enchantments-traverse/index.html</loc>
+    <lastmod>2026-12-16T04:16:24.852Z</lastmod>
   </url>
 </urlset>

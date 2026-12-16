@@ -1,5 +1,11 @@
 ---
-title: "Page not found"
+pagetitle: "404 · Page not found"
 ---
 
-Sorry, that page doesn't exist. Try the search above or head back to the [home page](/index.qmd).
+```{=html}
+<div class="err">
+  <div class="code grad-text">404</div>
+  <p>&gt; signal lost: that page doesn't exist.</p>
+  <p><a class="btn btn-ghost" href="/">Return to base&ensp;<i class="bi bi-arrow-right"></i></a></p>
+</div>
+```

@@ -1,6 +1,20 @@
 # Options shared by every blog post
 freeze: true
 title-block-banner: false
+# The site-wide full layout misaligns text and figures when there is a TOC;
+# article layout gives posts a proper body column with the TOC in the margin.
+page-layout: article
 toc: true
+# Captions under the photo (styled like carousel captions), not in the margin
+fig-cap-location: bottom
 toc-location: right
 citation: false
+# Footnotes render as open, collapsible boxes under the paragraph that cites
+# them (see html/footnote-boxes.lua) instead of in the margin, where long notes
+# overflow the sidebar and knock their paragraph out of alignment.
+filters:
+  - ../../html/footnote-boxes.lua
+  # Images on consecutive lines become a carousel (see html/photo-carousel.lua)
+  - ../../html/photo-carousel.lua
+  # []{.yt-play yt="<video id>"} becomes an inline play button (html/yt-play.lua)
+  - ../../html/yt-play.lua

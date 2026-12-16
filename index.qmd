@@ -1,53 +1,89 @@
 ---
 pagetitle: "Colin Brust"
-about:
-  template: trestles
-  id: about-block
-  image: "img/my_image.jpg"
-  image-shape: round
-  image-width: 14em
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/colinbrust/
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/colin-brust/
-    - icon: envelope
-      text: Email
-      href: "mailto:colin.brust@gmail.com"
-    - icon: file-earmark-text
-      text: Resume
-      href: cv/index.qmd
+description: "Data specialist at the Montana Climate Office. Climate data, code, and the outdoors."
+listing:
+  id: latest-posts
+  contents: blog/posts
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  fields: [image, date, title, description, reading-time]
 ---
 
-::: {#about-block}
+```{=html}
+<section class="hero">
+  <div class="hero-text">
+    <h1 class="hero-title"><span class="grad-text">Colin Brust</span></h1>
+    <p class="hero-sub">Data specialist building tools that make climate and weather data easy to access across Montana.</p>
+    <p class="hero-body">
+      I work at the <a href="https://climate.umt.edu/" target="_blank" rel="noopener">Montana Climate Office</a> in Missoula, where I develop our
+      <a href="https://mesonet.climate.umt.edu/api/docs/" target="_blank" rel="noopener">Mesonet API</a> and
+      <a href="https://mesonet.climate.umt.edu/dash/" target="_blank" rel="noopener">dashboard</a>.
+      I mostly write Python and R, and I'm always branching out. Off the clock, I'm rock climbing, trail running, or living out of a van somewhere in the West.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-glow" href="research/index.html">Explore research&ensp;<i class="bi bi-arrow-right"></i></a>
+      <a class="btn btn-ghost" href="blog/index.html">Read the blog</a>
+      <a class="btn btn-ghost" href="cv/index.html"><i class="bi bi-file-earmark-text"></i>&ensp;Resume</a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/colinbrust/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/colin-brust/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:colin.brust@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+    </div>
+  </div>
 
-[Data Specialist · Montana Climate Office]{.eyebrow}
+  <div class="hero-visual">
+    <div class="orb">
+      <img src="img/my_image.jpg" alt="Portrait of Colin Brust">
+    </div>
+  </div>
+</section>
 
-# Hi, I'm Colin.
+<div class="hud">
+  <div><div class="k">Role</div><div class="v">Data Specialist</div></div>
+  <div><div class="k">Base</div><div class="v">Missoula, Montana</div></div>
+  <div><div class="k">Stack</div><div class="v">Python · R</div></div>
+  <div><div class="k">Off-hours</div><div class="v">Climbing · Running</div></div>
+</div>
 
-::: {.lead-text}
-I'm a data specialist at the [Montana Climate Office](https://climate.umt.edu/) in Missoula, Montana. I build tools that make climate and weather data easy to access across the state, including our [Mesonet API](https://mesonet.climate.umt.edu/api/docs/) and [dashboard](https://mesonet.climate.umt.edu/dash/).
-:::
+<div class="section-label">Focus</div>
+<div class="focus-grid">
+  <div class="focus-card"><i class="bi bi-cloud-sun"></i><h3>Climate &amp; weather data infrastructure</h3></div>
+  <div class="focus-card"><i class="bi bi-diagram-3"></i><h3>APIs, dashboards &amp; data pipelines</h3></div>
+  <div class="focus-card"><i class="bi bi-globe"></i><h3>Remote sensing, drought &amp; soil moisture</h3></div>
+  <div class="focus-card"><i class="bi bi-cpu"></i><h3>Machine learning for environmental forecasting</h3></div>
+</div>
 
-I mostly work in Python and R, and I'm always branching out. When I'm not writing code, I'm usually rock climbing, trail running, or living out of a van somewhere in the West.
+<div class="section-label">Explore</div>
+<div class="explore-grid">
+  <a class="explore-card" href="research/index.html">
+    <span class="idx">// RESEARCH</span><i class="bi bi-arrow-up-right arrow"></i>
+    <h3>Research</h3>
+    <p>Peer-reviewed work on drought forecasting and evapotranspiration.</p>
+  </a>
+  <a class="explore-card" href="blog/index.html">
+    <span class="idx">// BLOG</span><i class="bi bi-arrow-up-right arrow"></i>
+    <h3>Blog</h3>
+    <p>Notes on code, climate data, and life outdoors.</p>
+  </a>
+  <a class="explore-card" href="van-life.html">
+    <span class="idx">// VANLIFE</span><i class="bi bi-arrow-up-right arrow"></i>
+    <h3>Vanlife</h3>
+    <p>Where the van has been lately.</p>
+  </a>
+  <a class="explore-card" href="cv/index.html">
+    <span class="idx">// RESUME</span><i class="bi bi-arrow-up-right arrow"></i>
+    <h3>Resume</h3>
+    <p>My current CV. View it here or download a PDF.</p>
+  </a>
+</div>
 
-## What I work on
+<div class="section-label">Latest posts</div>
+```
 
-::: {.interest-list}
-- <i class="bi bi-cloud-sun"></i> Climate & weather data infrastructure
-- <i class="bi bi-diagram-3"></i> APIs, dashboards, and data pipelines
-- <i class="bi bi-globe"></i> Remote sensing, drought & soil moisture research
-- <i class="bi bi-cpu"></i> Machine learning for environmental forecasting
-:::
-
-## Around the site
-
-::: {.interest-list}
-- <i class="bi bi-journal-text"></i> [Research](research/index.qmd): peer-reviewed work on drought forecasting and evapotranspiration
-- <i class="bi bi-pencil-square"></i> [Blog](blog/index.qmd): notes on code, data, and the outdoors
-- <i class="bi bi-signpost-split"></i> [Vanlife](van-life.qmd): where the van has been lately
-:::
-
+::: {#latest-posts}
 :::
