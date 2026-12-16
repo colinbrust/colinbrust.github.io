@@ -1,6 +1,6 @@
 ---
 title: Resume
-description: "My current CV. Read it below or grab the PDF."
+description: ""
 resources:
   - "cv.pdf"
 ---

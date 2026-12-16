@@ -456,6 +456,152 @@ When removed from the harness, the nuts are secured in place by the carabiner’
 </script>
 
 </main> <!-- /main -->
+<script>
+// lightbox.html: click (or tap, or Enter) an image in a page's content to see
+// it larger in a modal, with its caption. Images in a photo carousel open as a
+// group: arrows, arrow keys or a swipe move through them. Also starts every
+// photo carousel on load so swiping works before any arrow has been clicked
+// (Bootstrap only sets up a carousel's touch handling once it is started).
+(function () {
+  // Images to leave alone: the home-page portrait and anything that is a link
+  var SKIP = ".orb, .hero, a";
+
+  function startCarousels() {
+    if (!window.bootstrap || !bootstrap.Carousel) return;
+    document.querySelectorAll(".photo-carousel").forEach(function (el) {
+      bootstrap.Carousel.getOrCreateInstance(el, { interval: false, touch: true, ride: false });
+    });
+  }
+
+  function captionFor(img) {
+    var src = img.closest(".carousel-item")
+      ? img.closest(".carousel-item").querySelector(".pc-caption")
+      : (img.closest("figure") && img.closest("figure").querySelector("figcaption"));
+    if (!src) return null;
+    var c = src.cloneNode(true);
+    // Drop the slide counter and footnote machinery: they only work in place
+    c.querySelectorAll(".pc-count, details.fn-box, .fn-box-ref").forEach(function (n) { n.remove(); });
+    c.querySelectorAll("[id]").forEach(function (n) { n.removeAttribute("id"); });
+    return c.innerHTML.trim() ? c.innerHTML : null;
+  }
+
+  var box, imgEl, capEl, prevBtn, nextBtn, group = [], index = 0, lastFocus = null;
+
+  function build() {
+    box = document.createElement("div");
+    box.className = "lb";
+    box.hidden = true;
+    box.setAttribute("role", "dialog");
+    box.setAttribute("aria-modal", "true");
+    box.setAttribute("aria-label", "Enlarged image");
+    box.innerHTML =
+      '<button type="button" class="lb-close" aria-label="Close">&times;</button>' +
+      '<button type="button" class="lb-prev" aria-label="Previous image">&#8249;</button>' +
+      '<figure class="lb-figure"><img class="lb-img" alt=""><figcaption class="lb-cap"></figcaption></figure>' +
+      '<button type="button" class="lb-next" aria-label="Next image">&#8250;</button>';
+    document.body.appendChild(box);
+    imgEl = box.querySelector(".lb-img");
+    capEl = box.querySelector(".lb-cap");
+    prevBtn = box.querySelector(".lb-prev");
+    nextBtn = box.querySelector(".lb-next");
+
+    box.querySelector(".lb-close").addEventListener("click", close);
+    prevBtn.addEventListener("click", function () { step(-1); });
+    nextBtn.addEventListener("click", function () { step(1); });
+    // Click on the dark backdrop (not the image, caption or buttons) closes
+    box.addEventListener("click", function (e) {
+      if (e.target === box || e.target.classList.contains("lb-figure")) close();
+    });
+
+    // Swipe left/right through a carousel group
+    var x0 = null, y0 = null;
+    box.addEventListener("touchstart", function (e) {
+      if (e.touches.length !== 1) { x0 = null; return; }
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+    }, { passive: true });
+    box.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (group.length > 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (box.hidden) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") step(-1);
+      else if (e.key === "ArrowRight") step(1);
+      else if (e.key === "Tab") trapFocus(e);
+    });
+  }
+
+  function trapFocus(e) {
+    var f = Array.prototype.filter.call(box.querySelectorAll("button, a[href]"), function (el) {
+      return !el.hidden && el.offsetParent !== null;
+    });
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { last.focus(); e.preventDefault(); }
+    else if (!e.shiftKey && document.activeElement === last) { first.focus(); e.preventDefault(); }
+  }
+
+  function show(i) {
+    index = (i + group.length) % group.length;
+    var src = group[index];
+    imgEl.src = src.currentSrc || src.src;
+    imgEl.alt = src.alt || "";
+    var cap = captionFor(src);
+    capEl.innerHTML = cap || "";
+    capEl.hidden = !cap;
+    var multi = group.length > 1;
+    prevBtn.hidden = nextBtn.hidden = !multi;
+  }
+
+  function step(d) {
+    if (group.length < 2) return;
+    show(index + d);
+    // Keep the carousel on the page in step with the lightbox
+    var car = group[index].closest(".photo-carousel");
+    if (car && window.bootstrap) bootstrap.Carousel.getOrCreateInstance(car).to(index);
+  }
+
+  function open(img) {
+    if (!box) build();
+    var car = img.closest(".photo-carousel");
+    group = car ? Array.prototype.slice.call(car.querySelectorAll(".pc-frame img")) : [img];
+    lastFocus = document.activeElement;
+    show(group.indexOf(img));
+    box.hidden = false;
+    document.documentElement.classList.add("lb-open");
+    box.querySelector(".lb-close").focus();
+  }
+
+  function close() {
+    box.hidden = true;
+    imgEl.removeAttribute("src");
+    document.documentElement.classList.remove("lb-open");
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  function init() {
+    startCarousels();
+    document.querySelectorAll("main.content img").forEach(function (img) {
+      if (img.closest(SKIP)) return;
+      img.classList.add("lb-zoomable");
+      img.setAttribute("tabindex", "0");
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-label", "Enlarge image" + (img.alt ? ": " + img.alt : ""));
+      img.addEventListener("click", function () { open(img); });
+      img.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(img); }
+      });
+    });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

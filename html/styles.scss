@@ -1206,3 +1206,106 @@ main.content .quarto-figure {
     iframe { display: block; width: 100%; height: 100%; border: 0; }
   }
 }
+
+// ============================================================================
+// Lightbox (html/lightbox.html): click an image to see it larger
+// ============================================================================
+img.lb-zoomable { cursor: zoom-in; }
+img.lb-zoomable:focus-visible { outline: 2px solid $cyan; outline-offset: 3px; }
+
+// Let horizontal swipes on a carousel reach Bootstrap's swipe handling
+.photo-carousel .carousel-inner { touch-action: pan-y; }
+
+html.lb-open { overflow: hidden; }
+
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem 4.5rem;
+  background: rgba(3, 5, 10, 0.9);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: lb-in 0.18s ease-out;
+
+  &[hidden] { display: none; }
+
+  @media (max-width: 700px) { padding: 3.25rem 0.75rem 3.75rem; }
+}
+
+@keyframes lb-in { from { opacity: 0; } }
+
+.lb-figure {
+  margin: 0;
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lb-img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 7rem);
+  min-height: 0;
+  flex: 0 1 auto;
+  object-fit: contain;
+  border-radius: $border-radius;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+// Same caption box as on the page, always in dark colours over the backdrop
+.lb-cap {
+  max-width: min(46rem, 100%);
+  max-height: 30vh;
+  overflow-y: auto;
+  flex: 0 0 auto;
+  padding: 0.55rem 0.85rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: $border-radius;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #c7d0dd;
+
+  &[hidden] { display: none; }
+  p { margin: 0; }
+  p + p, p + ul, p + ol, ul + p, ol + p { margin-top: 0.6rem; }
+  ul, ol { margin-bottom: 0; padding-left: 1.25rem; }
+  strong { color: #e6edf7; }
+  a { color: #22d3ee; }
+}
+
+.lb-close, .lb-prev, .lb-next {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  background: rgba(5, 7, 13, 0.6);
+  color: #e6edf7;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+
+  &:hover, &:focus-visible { background: rgba(34, 211, 238, 0.2); border-color: #22d3ee; outline: none; }
+  &[hidden] { display: none; }
+}
+
+.lb-close { top: 0.75rem; right: 0.75rem; }
+.lb-prev  { left: 0.9rem;  top: 50%; transform: translateY(-50%); }
+.lb-next  { right: 0.9rem; top: 50%; transform: translateY(-50%); }
+
+// On phones, swipe instead; keep small arrows at the bottom corners
+@media (max-width: 700px) {
+  .lb-prev, .lb-next { top: auto; bottom: 0.75rem; transform: none; width: 2.4rem; height: 2.4rem; font-size: 1.4rem; }
+}

@@ -17,12 +17,11 @@ listing:
 <section class="hero">
   <div class="hero-text">
     <h1 class="hero-title"><span class="grad-text">Colin Brust</span></h1>
-    <p class="hero-sub">Data specialist building tools that make climate and weather data easy to access across Montana.</p>
+    <p class="hero-sub">Data scientist building tools that make climate and weather data easy to access across Montana. I also like to run.</p>
     <p class="hero-body">
-      I work at the <a href="https://climate.umt.edu/" target="_blank" rel="noopener">Montana Climate Office</a> in Missoula, where I develop our
-      <a href="https://mesonet.climate.umt.edu/api/docs/" target="_blank" rel="noopener">Mesonet API</a> and
-      <a href="https://mesonet.climate.umt.edu/dash/" target="_blank" rel="noopener">dashboard</a>.
-      I mostly write Python and R, and I'm always branching out. Off the clock, I'm rock climbing, trail running, or living out of a van somewhere in the West.
+      My name is Colin Brust and I'm a data scientist at the <a href="https://climate.umt.edu/" target="_blank" rel="noopener">Montana Climate Office</a> in Missoula, Montana. My work includes improving and developing our <a href="https://mesonet.climate.umt.edu/api/docs/" target="_blank" rel="noopener">Mesonet API</a> and <a href="https://mesonet.climate.umt.edu/dash/" target="_blank" rel="noopener">dashboard</a> to make climate and weather data easily accessible across Montana. I prefer using Python and R for most of my projects, but am working on branching out!
+      <br><br>
+      In my free time, I enjoy rock climbing and trail running in the mountains around Montana. I'm using this website as a place to put random ideas regarding code, research and outdoor recreation! 
     </p>
     <div class="hero-actions">
       <a class="btn btn-glow" href="blog/index.html">Read the blog&ensp;<i class="bi bi-arrow-right"></i></a>

@@ -1,6 +1,6 @@
 ---
 title: "Blog"
-description: "Notes on code, climate data, and life outdoors."
+description: "Adventures, trip and race reports, coding projects, etc."
 listing:
   contents: posts
   sort: "date desc"
