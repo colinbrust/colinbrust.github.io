@@ -875,6 +875,27 @@ a.explore-card {
   }
 }
 
+// Resume: PDF pages shown as images, stacked like paper
+.cv-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: $sunk;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    background: #fff;
+    border-radius: 2px;
+    box-shadow: 0 10px 30px -12px $shadow;
+    user-select: none;
+  }
+}
+
 // ============================================================================
 // Blog post pages
 // ============================================================================
@@ -1469,4 +1490,26 @@ html.lb-open { overflow: hidden; }
 // On phones, swipe instead; keep small arrows at the bottom corners
 @media (max-width: 700px) {
   .lb-prev, .lb-next { top: auto; bottom: 0.75rem; transform: none; width: 2.4rem; height: 2.4rem; font-size: 1.4rem; }
+}
+
+// Pinned card on the Blog page (blog/index.qmd)
+.pinned-listing .quarto-post {
+  border-color: rgba($cyan, 0.45) !important;
+
+  .pinned-tag {
+    font-family: $font-family-monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $cyan;
+    margin-bottom: 0.3rem;
+  }
+}
+
+// Tiny, subscript-like aside: [text]{.aside-whisper}
+.aside-whisper {
+  font-size: 0.7em;
+  vertical-align: sub;
+  line-height: 0;
+  color: $ink-3;
 }

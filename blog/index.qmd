@@ -12,3 +12,25 @@ listing:
 page-layout: full
 title-block-banner: false
 ---
+
+<!-- Pinned above the post listing. Plain HTML (same markup as a listing card)
+     rather than a second listing, so it stays out of the RSS feed. -->
+```{=html}
+<div class="pinned-listing quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+  <div class="quarto-post image-right">
+    <div class="thumbnail">
+      <a href="https://colinbrust.com/vanlife/" target = "_blank"><img src="https://colinbrust.com/vanlife/images/019_dulzura/van_at_dulzura_thumbnail.webp" class="thumbnail-image" alt="Our van parked at Dulzura Vineyard"></a>
+    </div>
+    <div class="body">
+      <a href="https://colinbrust.com/vanlife/" target="_blank" rel="noopener">
+        <div class="pinned-tag"><i class="bi bi-pin-angle-fill"></i> Pinned</div>
+        <h3 class="no-anchor listing-title">Vanlife: Our Year on the Road</h3>
+        <div class="listing-description">In 2026, Helen and I moved into a van and traveled around the Western U.S. for the year. Follow along on our travel blog and interactive map.</div>
+      </a>
+      <div class="listing-categories"><div class="listing-category">vanlife</div></div>
+    </div>
+  </div>
+</div>
+</div>
+```
