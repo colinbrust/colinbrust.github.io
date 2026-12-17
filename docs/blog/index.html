@@ -265,7 +265,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="trip report,reflection" data-listing-date-sort="1797404400000" data-listing-file-modified-sort="1797535205564" data-listing-reading-time-sort="17.165">
+<div class="quarto-post image-right" data-index="0" data-categories="trip report,reflection" data-listing-date-sort="1797404400000" data-listing-file-modified-sort="1797538898335" data-listing-reading-time-sort="17.175">
 <div class="thumbnail">
 <p><a href="../blog/posts/2026-12-16-enchantments-traverse/index.html"> <img src="../blog/posts/2026-12-16-enchantments-traverse/summit_selfie.JPG" class="thumnail-image"> </a></p>
 </div>
@@ -477,6 +477,7 @@ No posts yet. The first one is on its way.
         e.stopPropagation();          // don't open the lightbox
         fig.classList.add("was-touched");
         show(i);
+        frame();
       });
       holder.appendChild(pin);
       return pin;
@@ -488,6 +489,24 @@ No posts yet. The first one is on its way.
         p.classList.toggle("is-active", j === i);
         p.setAttribute("aria-pressed", j === i ? "true" : "false");
       });
+    }
+
+    // After a tap, scroll so the drawing and the step's note are both on
+    // screen: centred under the pinned navbar if they fit, top-aligned if not.
+    // Does nothing when they're already fully visible.
+    function frame() {
+      var header = document.getElementById("quarto-header");
+      var pad = 12;
+      var top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + pad;
+      var bottom = window.innerHeight - pad;
+      var r = fig.getBoundingClientRect();
+      if (r.top >= top && r.bottom <= bottom) return;
+      var room = bottom - top;
+      var delta = r.height <= room
+        ? r.top - top - (room - r.height) / 2
+        : r.top - top;
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollBy({ top: delta, behavior: still ? "auto" : "smooth" });
     }
 
     show(0);
