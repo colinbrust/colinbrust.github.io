@@ -143,10 +143,12 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="alternate" type="application/rss+xml" title="Colin Brust" href="index.xml"><meta property="og:title" content="Colin Brust - Blog">
 <meta property="og:description" content="Adventures, trip and race reports, coding projects, etc.">
+<meta property="og:image" content="https://colinbrust.com/vanlife/images/019_dulzura/van_at_dulzura_thumbnail.webp">
 <meta property="og:site-name" content="Colin Brust">
 <meta name="twitter:title" content="Colin Brust - Blog">
 <meta name="twitter:description" content="Adventures, trip and race reports, coding projects, etc.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://colinbrust.com/vanlife/images/019_dulzura/van_at_dulzura_thumbnail.webp">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed">
@@ -238,13 +240,32 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
+<!-- Pinned above the post listing. Plain HTML (same markup as a listing card)
+     rather than a second listing, so it stays out of the RSS feed. -->
+<div class="pinned-listing quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+  <div class="quarto-post image-right">
+    <div class="thumbnail">
+      <a href="https://colinbrust.com/vanlife/" target="_blank"><img src="https://colinbrust.com/vanlife/images/019_dulzura/van_at_dulzura_thumbnail.webp" class="thumbnail-image" alt="Our van parked at Dulzura Vineyard"></a>
+    </div>
+    <div class="body">
+      <a href="https://colinbrust.com/vanlife/" target="_blank" rel="noopener">
+        <div class="pinned-tag"><i class="bi bi-pin-angle-fill"></i> Pinned</div>
+        <h3 class="no-anchor listing-title">Vanlife: Our Year on the Road</h3>
+        <div class="listing-description">In 2026, Helen and I moved into a van and traveled around the Western U.S. for the year. Follow along on our travel blog and interactive map.</div>
+      </a>
+      <div class="listing-categories"><div class="listing-category">vanlife</div></div>
+    </div>
+  </div>
+</div>
+</div>
 
 
 
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="trip report,reflection" data-listing-date-sort="1797404400000" data-listing-file-modified-sort="1797460424324" data-listing-reading-time-sort="15.73">
+<div class="quarto-post image-right" data-index="0" data-categories="trip report,reflection" data-listing-date-sort="1797404400000" data-listing-file-modified-sort="1797535205564" data-listing-reading-time-sort="17.165">
 <div class="thumbnail">
 <p><a href="../blog/posts/2026-12-16-enchantments-traverse/index.html"> <img src="../blog/posts/2026-12-16-enchantments-traverse/summit_selfie.JPG" class="thumnail-image"> </a></p>
 </div>
@@ -267,7 +288,7 @@ reflection
 </div>
 <a href="../blog/posts/2026-12-16-enchantments-traverse/index.html">
 <div class="listing-description">
-<p>A trip report of the Enchantments Traverse and reflections on time with a good friend</p>
+<p>A trip report of running the Enchantments Traverse and reflections on good times with a good friend</p>
 </div>
 </a>
 </div>
@@ -426,6 +447,56 @@ No posts yet. The first one is on its way.
     });
   }
 
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+<script>
+// annotated-fig.html: pins for annotated drawings (see .annotated-fig in
+// styles.scss). Adds a button on each panel's drawn number, at the note's
+// --px / --py. The CSS only shows the pins when the figure is narrow; tapping
+// one shows that step's note under the image. The first step starts active.
+(function () {
+  function setup(fig) {
+    var holder = fig.querySelector(".annotated-img");
+    var notes = Array.prototype.slice.call(fig.querySelectorAll(".fig-note"));
+    if (!holder || !notes.length) return;
+
+    var pins = notes.map(function (note, i) {
+      var num = note.querySelector(".fig-note-num");
+      var label = num ? num.textContent.replace(/\.$/, "") : String(i + 1);
+      var pin = document.createElement("button");
+      pin.type = "button";
+      pin.className = "fig-pin";
+      pin.textContent = label;
+      pin.style.setProperty("--px", note.style.getPropertyValue("--px"));
+      pin.style.setProperty("--py", note.style.getPropertyValue("--py"));
+      pin.setAttribute("aria-label", "Step " + label + ": " +
+        note.textContent.replace(/^\s*\S+\s*/, "").trim());
+      pin.addEventListener("click", function (e) {
+        e.stopPropagation();          // don't open the lightbox
+        fig.classList.add("was-touched");
+        show(i);
+      });
+      holder.appendChild(pin);
+      return pin;
+    });
+
+    function show(i) {
+      notes.forEach(function (n, j) { n.classList.toggle("is-active", j === i); });
+      pins.forEach(function (p, j) {
+        p.classList.toggle("is-active", j === i);
+        p.setAttribute("aria-pressed", j === i ? "true" : "false");
+      });
+    }
+
+    show(0);
+    fig.classList.add("is-ready");
+  }
+
+  function init() {
+    document.querySelectorAll(".annotated-fig").forEach(setup);
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
