@@ -380,6 +380,7 @@ ul.task-list li input[type="checkbox"] {
         e.stopPropagation();          // don't open the lightbox
         fig.classList.add("was-touched");
         show(i);
+        frame();
       });
       holder.appendChild(pin);
       return pin;
@@ -391,6 +392,24 @@ ul.task-list li input[type="checkbox"] {
         p.classList.toggle("is-active", j === i);
         p.setAttribute("aria-pressed", j === i ? "true" : "false");
       });
+    }
+
+    // After a tap, scroll so the drawing and the step's note are both on
+    // screen: centred under the pinned navbar if they fit, top-aligned if not.
+    // Does nothing when they're already fully visible.
+    function frame() {
+      var header = document.getElementById("quarto-header");
+      var pad = 12;
+      var top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + pad;
+      var bottom = window.innerHeight - pad;
+      var r = fig.getBoundingClientRect();
+      if (r.top >= top && r.bottom <= bottom) return;
+      var room = bottom - top;
+      var delta = r.height <= room
+        ? r.top - top - (room - r.height) / 2
+        : r.top - top;
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollBy({ top: delta, behavior: still ? "auto" : "smooth" });
     }
 
     show(0);
