@@ -244,7 +244,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="trip report,reflection" data-listing-date-sort="1797404400000" data-listing-file-modified-sort="1797460424324" data-listing-reading-time-sort="15.73">
+<div class="quarto-post image-right" data-index="0" data-categories="trip report,reflection" data-listing-date-sort="1797404400000" data-listing-file-modified-sort="1797528784523" data-listing-reading-time-sort="16.855">
 <div class="thumbnail">
 <p><a href="../blog/posts/2026-12-16-enchantments-traverse/index.html"> <img src="../blog/posts/2026-12-16-enchantments-traverse/summit_selfie.JPG" class="thumnail-image"> </a></p>
 </div>
@@ -426,6 +426,56 @@ No posts yet. The first one is on its way.
     });
   }
 
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+<script>
+// annotated-fig.html: pins for annotated drawings (see .annotated-fig in
+// styles.scss). Adds a button on each panel's drawn number, at the note's
+// --px / --py. The CSS only shows the pins when the figure is narrow; tapping
+// one shows that step's note under the image. The first step starts active.
+(function () {
+  function setup(fig) {
+    var holder = fig.querySelector(".annotated-img");
+    var notes = Array.prototype.slice.call(fig.querySelectorAll(".fig-note"));
+    if (!holder || !notes.length) return;
+
+    var pins = notes.map(function (note, i) {
+      var num = note.querySelector(".fig-note-num");
+      var label = num ? num.textContent.replace(/\.$/, "") : String(i + 1);
+      var pin = document.createElement("button");
+      pin.type = "button";
+      pin.className = "fig-pin";
+      pin.textContent = label;
+      pin.style.setProperty("--px", note.style.getPropertyValue("--px"));
+      pin.style.setProperty("--py", note.style.getPropertyValue("--py"));
+      pin.setAttribute("aria-label", "Step " + label + ": " +
+        note.textContent.replace(/^\s*\S+\s*/, "").trim());
+      pin.addEventListener("click", function (e) {
+        e.stopPropagation();          // don't open the lightbox
+        fig.classList.add("was-touched");
+        show(i);
+      });
+      holder.appendChild(pin);
+      return pin;
+    });
+
+    function show(i) {
+      notes.forEach(function (n, j) { n.classList.toggle("is-active", j === i); });
+      pins.forEach(function (p, j) {
+        p.classList.toggle("is-active", j === i);
+        p.setAttribute("aria-pressed", j === i ? "true" : "false");
+      });
+    }
+
+    show(0);
+    fig.classList.add("is-ready");
+  }
+
+  function init() {
+    document.querySelectorAll(".annotated-fig").forEach(setup);
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();

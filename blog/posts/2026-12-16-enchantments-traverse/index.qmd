@@ -20,25 +20,36 @@ The Enchantment Traverse is an 18-mile stretch of trail just outside Leavenworth
 
 As I passed the climbers and continued towards the top of the pass, I thought about me and Bryson’s first big backcountry outing. We had long talked about climbing My Mom’s Muscle Shirt, an 8-pitch 5.10+ on the Flathead Buttress in Blodgett Canyon, an hour south of where we went to college in Missoula. Our first attempt of the route was in April of 2017. It was a week or so before final exams, and Bryson coaxed me away from studying and convinced me that it would be a good idea to give it a shot, seeing as there was no rain in the forecast and it was looking to be a cool sunny day. We left early in the morning and made good time on the rather long and steep approach to the buttress. We opted to go for a fast and light ascent, only bringing a small pack with 2L of water and some snacks. I ripped up the first pitch and then Bryson took the second. As I followed up the second pitch I was blown away that Bryson had let it so fearlessly. Bryson was the type of climber who would go bolt-to-bolt on a hard sport climb, proclaiming that clipping bolts just wasn’t his thing, only to walk up an equally difficult trad route and call it soft because there were such good jams the whole way. The climbing consisted of balancing on sloping edges and placing protection in little pods. In my subsequent ascents of the route, I have always been wigged out on this pitch and to this day I’m amazed that Bryson led it so casually. 
 
-Everything was going great as we approached the big ledge before the fourth pitch, where you can have a nice break before heading up towards the crux pitches. As I racked up for the fourth pitch offwidth, one of our ropes, which we had neatly stacked on the ledge, started to slither away and fall down the cliff. While this wasn’t an immediate concern, seeing as the rope was clipped to our anchor, it quickly became an issue when it perfectly wrapped itself around the trunk of a large tree 70 meters below, making it impossible to pull it up. We rock paper scissored for who would have to deal with the situation and luck sided with Bryson that day. To free the rope, I had to rappel its entire length and unwrap it from the tree. Easy. Not easy? Ascending 70 meters of rope on a gently overhanging wall with nothing but a GriGri, prusik and double-length sling. For the uninitiated, see Figure 1. Needless to say, I arrived back at our ledge exhausted and thirsty. I would have been ok with bailing right then and there, but Bryson’s evergreen stoke motivated me to keep going. I downed a few big chugs of water and quested up the next pitch. Bryson followed and we regrouped beneath the crux pitch, which was Bryson’s to lead. The only memory I have from the pitch is Bryson climbing around a corner and out of sight. A few minutes later, I’m hoisted up as Bryson takes a fall at the route’s crux. The response to my standard “You all good?” is “YEAH!!! THIS CLIMB IS AWESOME!!!” Despite the fall, Bryson was ecstatic when I eventually climbed up to meet him at the top of the pitch. Unfortunately, a good attitude can only get you so far. By the time we arrived above the crux pitch, we had run out of water and we were both quite parched. Regardless, we decided to try and tag the summit, as we were only two pitches away. It was my turn to lead, so I started up the next pitch, which quickly shut me down. The long day, lack of water, and relative lack of experience at big multi-pitch outings like this had shut me down. I lowered back down to the anchor and Bryson gave it a go, only to reach the same result (with bonus bicep cramps). We decided it would be best to bail, and rappelled back to the ground, determined to come back another day and get to the top. 
-
-<figure class="figure">
-<img src="ascend_rope.jpg" class="img-fluid figure-img" style="width: 50%; display: block; margin: 0 auto;" alt="Drawing of how to ascend a rope with a GriGri, prusik and sling">
+Everything was going great as we approached the big ledge before the fourth pitch, where you can have a nice break before heading up towards the crux pitches. As I racked up for the fourth pitch offwidth, one of our ropes, which we had neatly stacked on the ledge, started to slither away and fall down the cliff. While this wasn’t an immediate concern, seeing as the rope was clipped to our anchor, it quickly became an issue when it perfectly wrapped itself around the trunk of a large tree 70 meters below, making it impossible to pull it up. We rock paper scissored for who would have to deal with the situation and luck sided with Bryson that day. To free the rope, I had to rappel its entire length and unwrap it from the tree. Easy. Not easy? Ascending 70 meters of rope on a gently overhanging wall with nothing but a GriGri, prusik and double-length sling. For the uninitiated, see Figure 1. 
+<figure class="figure annotated">
+<div class="annotated-fig">
+<div class="annotated-img">
+<img src="ascend_rope.jpg" class="img-fluid figure-img" alt="Drawing of how to ascend a rope with a GriGri, prusik and sling">
+</div>
+<div class="fig-note left" style="--top: 30%; --px: 4.8%; --py: 14.1%;" aria-hidden="true"><span class="fig-note-num">1.</span>Secure prusik, attach a double-length sling to the prusik's loop, remember to smile :)</div>
+<div class="fig-note right" style="--top: 30%; --px: 55.1%; --py: 13.9%;" aria-hidden="true"><span class="fig-note-num">2.</span>Step into sling and step up, introducing slack. Try hard!</div>
+<div class="fig-note left" style="--top: 62%; --px: 4.0%; --py: 51.1%;" aria-hidden="true"><span class="fig-note-num">3.</span>Pull slack through grigri to capture your progress (while standing in the sling).</div>
+<div class="fig-note right" style="--top: 62%; --px: 56.4%; --py: 52.1%;" aria-hidden="true"><span class="fig-note-num">4.</span>Grip rope and prusik. Slide prusik up the rope.</div>
+<div class="fig-note left" style="--top: 88%; --px: 4.0%; --py: 77.9%;" aria-hidden="true"><span class="fig-note-num">5.</span>Repeat process 1 to 486 times, depending on the length of rope you are ascending.</div>
+<div class="fig-note right" style="--top: 88%; --px: 58.0%; --py: 79.3%;" aria-hidden="true"><span class="fig-note-num">6.</span>When you are done, cry tears of joy, vomit from overexertion or give thanks that you are done. Or do all three!</div>
+</div>
 <figcaption class="figure-caption">
 
-Figure 1: How to Ascend a Rope: Gumby[^1] Edition. Definitions:
+Figure 1: How to Ascend a Rope: Gumby[^1] Edition. 
+
+Definitions:
 
 - **GriGri:** A belay device that looks more or less identical to my drawing.
 - **Prusik:** A friction hitch that is created by looping a piece of cordage around a rope a few times. When the loose end of the hitch is pulled, it grips the rope and can hold your body weight. When you grasp the hitch itself, it can be slid up or down the rope.
 - **Sling:** A loop of nylon webbing.
 - **Rope:** A rope.
 
-1. Secure prusik, attach a double-length sling to the prusiks loop, remember to smile :)
+<!-- 1. Secure prusik, attach a double-length sling to the prusiks loop, remember to smile :)
 2. Step into sling and step up, introducing slack. Try hard!
 3. Pull slack through grigri to capture your progress (while standing in the sling).
 4. Grip rope and prusik. Slide prusik up the rope.
 5. Repeat process 1 to 486 times, depending on the length of rope you are ascending.
-6. When you are done, cry tears of joy, vomit from overexertion or give thanks that you are done. Or do all three!
+6. When you are done, cry tears of joy, vomit from overexertion or give thanks that you are done. Or do all three! -->
 
 If for some reason this flawless drawing isn't getting the point across, here is a YouTube video demonstrating the technique. Of course, I couldn't find a video with the exact setup I explained, so just pretend that instead of an ascender, he has a prusik on the rope. <a href="https://www.youtube.com/watch?v=2pkAnB-hQQw" target="_blank" rel="noopener noreferrer">How to Ascend a Rope</a>
 
@@ -46,6 +57,7 @@ If for some reason this flawless drawing isn't getting the point across, here is
 
 </figcaption>
 </figure>
+Needless to say, I arrived back at our ledge exhausted and thirsty. I would have been ok with bailing right then and there, but Bryson’s evergreen stoke motivated me to keep going. I downed a few big chugs of water and quested up the next pitch. Bryson followed and we regrouped beneath the crux pitch, which was Bryson’s to lead. The only memory I have from the pitch is Bryson climbing around a corner and out of sight. A few minutes later, I’m hoisted up as Bryson takes a fall at the route’s crux. The response to my standard “You all good?” is “YEAH!!! THIS CLIMB IS AWESOME!!!” Despite the fall, Bryson was ecstatic when I eventually climbed up to meet him at the top of the pitch. Unfortunately, a good attitude can only get you so far. By the time we arrived above the crux pitch, we had run out of water and we were both quite parched. Regardless, we decided to try and tag the summit, as we were only two pitches away. It was my turn to lead, so I started up the next pitch, which quickly shut me down. The long day, lack of water, and relative lack of experience at big multi-pitch outings like this had shut me down. I lowered back down to the anchor and Bryson gave it a go, only to reach the same result (with bonus bicep cramps). We decided it would be best to bail, and rappelled back to the ground, determined to come back another day and get to the top. 
 
 As I started my run down from Asgard Pass, rotating between podcasts and songs starting with the letter A, I was blown away by the mountains and landscape around me. The high country surrounding the pass was still completely covered in snow, and navigation required a combination of GPS and following the tall wooden posts stuck along the trail to help hikers navigate when the trail is still snowed in. As I made my way past the snow-covered outcroppings and iced-over lakes, the prominent jagged form of Prusik Peak came into view to my left. The impressive tower hosts a number of big alpine rock climbs. The setting, remoteness and scale of rock brought me back to the summer of 2017, when Bryson and I spent a weekend climbing in Washington Pass.
 
@@ -59,7 +71,7 @@ The main objective of the trip was to climb the Liberty Crack, a 1,200 foot gran
 
 "What are you guys planning to get on?" The cashier asks as we plop a rope,two aiders, a bag of chalk and a rack of micronuts onto the counter. "We were hoping to do the Liberty Crack" one of us replies. The cashier goes bug-eyed, incredulous that these two gumbies buying 3/4 of the route's required gear would have a snowball's chance in hell even hiking to the base of the climb. "The Liberty Crack!?!? Hmm. Good luck with that!" Were we gumbies? No doubt. Were we going to prove that cashier wrong. You bet your ass we were.
 
-[^1]: Gumby (n) - ˈgəm-bē: A inexperienced and helpless climber that often does needlessly complex or stupid things. Example(s): "That gumby is climbing Shoshone (a 4-pitch 5.8) with a backpacking backpack on!" or "That poor gumby! His approach shoe just fell off his harness and flew off the cliff" At the end of the 2,000 foot Inti Watana, requiring a 2 hour hike out in the dark, forcing the gumby to do the entire hike in his climbing shoe, or "That guy was talking a big game about onsighting that route, but he took at every bolt and is on the verge of tears complaining about how stupid the route is. What a gumby!" As a climber struggles up After Shock (11c) in Vantage, WA, despite never having successfully completed a 5.11 in his life." All of which may or may not be derived from personal experience.
+[^1]: Gumby (n) - ˈgəm-bē: A inexperienced and helpless climber that often does needlessly complex or stupid things. Example(s): "That gumby is climbing Shoshone (a 4-pitch 5.8) with a backpacking backpack on!" or "That poor gumby! His approach shoe just fell off his harness and flew off the cliff" At the end of the 2,000 foot Inti Watana, requiring a 2 hour hike out in the dark, forcing the gumby to do the entire hike in his climbing shoe, or "That guy was talking a big game about onsighting that route, but he took at every bolt and is on the verge of tears complaining about how stupid the route is. What a gumby!" As a climber struggles up After Shock (11c) in Vantage, WA, despite never having successfully completed a 5.11 in his life." I may or may not have been the gumby in each of these scenarios.
 
 The next day, we set out to vindicate ourselves. The day went by in a blur, with only a handful of special moments breaking through the fog:
 
@@ -67,17 +79,25 @@ The next day, we set out to vindicate ourselves. The day went by in a blur, with
 - I aid climb through the Lithuanian Lip, a horizontal roof with only a thin seam in the back of it. Placing a piece, stepping in my aid ladder, placing another piece, repeat. 
 - A few pitches later, Bryson climbs up to meet me at the belay. "Beers on you tonight!" "What do you mean?" "You dropped the whole rack of nuts!"[^2] He explains that as I unclipped the carabiner holding the nuts from my harness, a majority of the nuts flew off. I look down to confirm. Two sad, lonely nuts remain. After minutes of profuse apologies, offers of repayment, promises to go search for the nuts at the base of the cliff, Bryson is stern with me. "Stop apologizing. It just happens. Buy some beer for us tonight and we'll call it even."
 
-<figure class="figure">
-<img src="rack_nuts.jpg" class="img-fluid figure-img" style="width: 50%; display: block; margin: 0 auto;" alt="Drawing of how to properly rack nuts on a harness">
+<figure class="figure annotated">
+<div class="annotated-fig">
+<div class="annotated-img">
+<img src="rack_nuts.jpg" class="img-fluid figure-img" alt="Drawing of how to properly rack nuts on a harness">
+</div>
+<div class="fig-note left" style="--top: 21%; --px: 1.8%; --py: 12.6%;" aria-hidden="true"><span class="fig-note-num">1.</span>Carabiner is clipped upside down onto the gear loop.</div>
+<div class="fig-note right" style="--top: 21%; --px: 52.0%; --py: 11.2%;" aria-hidden="true"><span class="fig-note-num">2.</span>Because of the carabiner's orientation, the nuts are able to easily slide off the carabiner and into the abyss when removed from the gear loop.</div>
+<div class="fig-note left" style="--top: 50.5%; --px: 2.9%; --py: 43.7%;" aria-hidden="true"><span class="fig-note-num">1a.</span>Carabiner is clipped correctly to the gear loop.</div>
+<div class="fig-note right" style="--top: 50.5%; --px: 53.6%; --py: 42.7%;" aria-hidden="true"><span class="fig-note-num">2a.</span>When removed from the harness, the nuts are secured in place by the carabiner's gate.</div>
+</div>
 <figcaption class="figure-caption">
 Figure 2: How To/Not To Rack Nuts
 
-<ol class="labelled-list">
+<!-- <ol class="labelled-list">
 <li data-label="1.">Carabiner is clipped upside down onto the gear loop.</li>
 <li data-label="2.">Because of the carabiner's orientation, the nuts are able to easily slide off the carabiner and into the abyss when removed from the gear loop.</li>
 <li data-label="1a.">Carabiner is clipped correctly to the gear loop.</li>
 <li data-label="2a.">When removed from the harness, the nuts are secured in place by the carabiner's gate.</li>
-</ol>
+</ol> -->
 
 </figcaption>
 </figure>
@@ -98,4 +118,4 @@ The rest of my run through the Enchantments was filled with postholing through t
 ![One of the many beautiful alpine lakes I encountered](pretty_lake.jpeg)
 ![The view of Snow Lake (I think) as I descended](snow_lake.jpeg)
 
-Bryson passed away in a climbing accident in Alaska’s Mendenhall Towers in 2019. Even though I can no longer go out and practice being a gumby in the mountains with him, I still get to reminisce and relive the experiences we had together when I'm adventuring in the mountains. 
+Bryson passed away in a climbing accident in Alaska’s Mendenhall Towers in 2019. Even though I can no longer go out and practice being a gumby with him, I still get to reminisce and relive the experiences we had together when I'm adventuring in the mountains. 

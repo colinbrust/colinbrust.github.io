@@ -81,4 +81,6 @@ format:
     footnotes-hover: true
     smooth-scroll: true
     include-in-header: html/color-scheme.html
-    include-after-body: html/lightbox.html
+    include-after-body:
+      - html/lightbox.html
+      - html/annotated-fig.html

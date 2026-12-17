@@ -996,20 +996,12 @@ main.content details.fn-box {
   .fn-box-body {
     padding: 0.1rem 0.75rem 0.5rem;
     p { font-size: inherit; margin-bottom: 0.5rem; }
-    p:last-of-type { display: inline; }
-  }
-
-  .fn-box-back {
-    margin-left: 0.4rem;
-    color: $ink-3;
-    text-decoration: none;
-    &:hover { color: $cyan; }
+    p:last-of-type { margin-bottom: 0; }
   }
 }
 
-// Footnote hover popups: wider than tippy's 500px default, no back-link
-.tippy-box:has(.fn-box-back) { max-width: min(42rem, 92vw) !important; }
-.tippy-content .fn-box-back { display: none; }
+// Footnote hover popups: wider than tippy's 500px default
+.tippy-box:has(.fn-box-end) { max-width: min(42rem, 92vw) !important; }
 
 // ============================================================================
 // Photo carousels (html/photo-carousel.lua): images on consecutive lines
@@ -1105,6 +1097,175 @@ ol.labelled-list {
     width: 1.9rem;
     text-align: right;
   }
+}
+
+// Annotated drawings (figure.annotated > .annotated-fig > .annotated-img + .fig-note*).
+// Each .fig-note carries three positions, all percentages of the image:
+//   --top        where its box sits beside the image (wide layout)
+//   --px / --py  the centre of the panel's hand-drawn number (narrow layout)
+// Wide: the image takes the middle half and the notes sit either side, each
+// with an arrow pointing at its panel. Narrow (the figure itself is under
+// 720px, so it reacts to the column, not the window): the image goes full
+// width, html/annotated-fig.html puts a tappable pin on each drawn number and
+// the chosen step shows in a box under the image. All the notes share one grid
+// cell there, so the box is as tall as the longest step and nothing jumps.
+// Without JavaScript the narrow layout is just the image and its caption.
+figure.annotated {
+  container: annotated / inline-size;
+}
+
+.annotated-fig {
+  position: relative;
+  width: 50%;
+  margin: 0 auto;
+}
+
+.annotated-img {
+  position: relative;
+  // Pandoc wraps the image in a <p>: no margins, so this box is exactly the
+  // image and the pins' percentages land where they should
+  p { margin: 0 !important; }
+  img { display: block; width: 100%; margin: 0 !important; }
+}
+
+.fig-note {
+  --note-gap: 30px;
+  position: absolute;
+  top: var(--top);
+  width: calc(50% - var(--note-gap) - 4px);
+  transform: translateY(-50%);
+  padding: 0.4rem 0.55rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: $body-color;
+  background: $panel;
+  border: 1px solid $line;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba($shadow, 0.35);
+
+  p { margin: 0; }
+
+  .fig-note-num {
+    font-weight: 700;
+    margin-right: 0.25rem;
+  }
+
+  // the arrow: one pseudo-element masked with a right-pointing arrow shape and
+  // filled with the theme's muted text colour; flipped for .right notes
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: calc(var(--note-gap) - 4px);
+    height: 12px;
+    background-color: $ink-3;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 12'%3E%3Crect x='0' y='5' width='20' height='2'/%3E%3Cpolygon points='18,0 26,6 18,12'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 12'%3E%3Crect x='0' y='5' width='20' height='2'/%3E%3Cpolygon points='18,0 26,6 18,12'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+  }
+
+  &.left {
+    right: calc(100% + var(--note-gap));
+    text-align: right;
+    &::after { left: 100%; transform: translateY(-50%); }
+  }
+  &.right {
+    left: calc(100% + var(--note-gap));
+    &::after { right: 100%; transform: translateY(-50%) scaleX(-1); }
+  }
+}
+
+// Pins only exist in the narrow layout
+.fig-pin { display: none; }
+
+@container annotated (max-width: 719.98px) {
+  .annotated-fig {
+    width: 100%;
+    max-width: 460px;
+    display: grid;
+  }
+  .annotated-img { grid-area: 1 / 1; }
+
+  // every note stacks in row 2; only the active one is visible
+  .fig-note,
+  .fig-note.left,
+  .fig-note.right {
+    position: relative;
+    grid-area: 2 / 1;
+    top: auto; left: auto; right: auto;
+    width: auto;
+    transform: none;
+    margin-top: 14px;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.85rem;
+    text-align: left;
+    visibility: hidden;
+    display: none;
+
+    // a notch pointing up at the image, lined up under this step's pin
+    &::after {
+      top: -7px;
+      left: clamp(0.75rem, calc(var(--px) - 6px), calc(100% - 1.5rem));
+      right: auto;
+      width: 12px;
+      height: 12px;
+      transform: rotate(45deg);
+      -webkit-mask: none;
+      mask: none;
+      background: $panel;
+      border-left: 1px solid $line;
+      border-top: 1px solid $line;
+    }
+  }
+  .annotated-fig.is-ready .fig-note { display: block; }
+  .annotated-fig.is-ready .fig-note.is-active { visibility: visible; }
+
+  .fig-pin {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    left: clamp(15px, var(--px), calc(100% - 15px));
+    top: var(--py);
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 2px solid $cyan;
+    background: rgba($panel, 0.9);
+    color: $cyan;
+    font: 700 0.72rem/1 $font-family-sans-serif;
+    box-shadow: 0 1px 6px rgba($shadow, 0.4);
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, transform 0.15s;
+
+    &:hover { transform: translate(-50%, -50%) scale(1.1); }
+    &:focus-visible { outline: 2px solid $violet; outline-offset: 2px; }
+
+    &.is-active {
+      background: $cyan;
+      color: $panel;
+    }
+  }
+
+  // until the reader taps one, the pins pulse gently to say "tap me"
+  .annotated-fig:not(.was-touched) .fig-pin:not(.is-active)::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    border: 2px solid $cyan;
+    animation: fig-pin-pulse 1.8s ease-out infinite;
+    pointer-events: none;
+  }
+}
+
+@keyframes fig-pin-pulse {
+  from { transform: scale(1); opacity: 0.7; }
+  to   { transform: scale(1.8); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fig-pin::before { animation: none !important; }
 }
 
 // Hand-written HTML figures: same spacing as Quarto's figures

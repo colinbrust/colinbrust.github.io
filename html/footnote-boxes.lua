@@ -33,7 +33,8 @@ local function note_box(n)
   })
   blocks:extend(notes[tonumber(n)])
   blocks:insert(pandoc.RawBlock("html",
-    string.format('<a href="#fnboxref-%s" class="fn-box-back" aria-label="Back to text">↩</a></div></details>', n)))
+    -- fn-box-end is an empty marker the stylesheet uses to spot footnote popups
+    '<span class="fn-box-end" hidden></span></div></details>'))
   return blocks
 end
 
